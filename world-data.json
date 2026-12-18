@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T22:28:41.313457+00:00",
+  "generatedAt": "2026-12-18T01:40:28.433468+00:00",
   "sources": {
     "weather": "AviationWeather.gov",
     "spaceWeather": "NOAA SWPC",
@@ -15,53 +15,53 @@
   },
   "mediaSignal1": {
     "source": "Wikimedia Commons",
-    "title": "File:Brake Through Of kpongu Dam AWC Africa Wiki Challenge 309.jpg",
-    "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Mayor_555&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Mayor 555 (page does not exist)\">Mayor 555</a>",
-    "license": "CC0",
+    "title": "File:Podiceps gallardoi(by Artin Hasanzadeh).jpg",
+    "artist": "نویسنده: هوش مصنوعی چت جی چی تی",
+    "license": "Public domain",
     "rights": "CC0/Public Domain only; selected automatically for commercial-use safety.",
-    "page": "https://commons.wikimedia.org/wiki/File:Brake_Through_Of_kpongu_Dam_AWC_Africa_Wiki_Challenge_309.jpg"
+    "page": "https://commons.wikimedia.org/wiki/File:Podiceps_gallardoi%28by_Artin_Hasanzadeh%29.jpg"
   },
   "mediaSignal2": {
     "source": "NOAA GOES",
-    "name": "NOAA GOES-18 CONUS",
-    "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/CONUS/GEOCOLOR/1250x750.jpg"
+    "name": "NOAA GOES-19 CONUS",
+    "url": "https://cdn.star.nesdis.noaa.gov/GOES19/ABI/CONUS/GEOCOLOR/1250x750.jpg"
   },
   "atmosphere": {
-    "name": "KN40",
-    "station": "KN40",
-    "lat": 40.5663,
-    "lon": -74.9786,
+    "name": "K7S0",
+    "station": "K7S0",
+    "lat": 47.5676,
+    "lon": -114.0999,
     "weather": "No coded weather",
-    "temperature": 2.5,
-    "dewpoint": -5.4,
-    "windSpeed": 4.0,
-    "windDirection": 210.0,
+    "temperature": 2.0,
+    "dewpoint": -2.0,
+    "windSpeed": 8.0,
+    "windDirection": 140.0,
     "visibility": "10+",
     "flightCategory": "VFR",
-    "observationTime": "2026-12-17T22:15:00.000Z",
-    "observationTimestamp": "2026-12-17T22:15:00+00:00",
-    "raw": "METAR KN40 172215Z AUTO 21004KT 10SM CLR 03/M05 A3015 RMK AO2 T00251054"
+    "observationTime": "2026-12-18T01:35:00.000Z",
+    "observationTimestamp": "2026-12-18T01:35:00+00:00",
+    "raw": "METAR K7S0 180135Z AUTO 14008KT 10SM FEW032 OVC055 02/M02 A3018 RMK A01"
   },
   "randomPlace": {
-    "name": "LYBE",
-    "station": "LYBE",
-    "lat": 44.824,
-    "lon": 20.291,
-    "weather": "BR",
-    "temperature": 2.0,
-    "dewpoint": 2.0,
-    "windSpeed": 2.0,
-    "windDirection": 0.0,
-    "visibility": "1.86",
-    "flightCategory": "IFR",
-    "observationTime": "2026-12-17T22:00:00.000Z",
-    "observationTimestamp": "2026-12-17T22:00:00+00:00",
-    "raw": "METAR LYBE 172200Z VRB02KT 3000 BR NSC 02/02 Q1022 NOSIG"
+    "name": "LEPA",
+    "station": "LEPA",
+    "lat": 39.561,
+    "lon": 2.737,
+    "weather": "No coded weather",
+    "temperature": 13.0,
+    "dewpoint": 9.0,
+    "windSpeed": 14.0,
+    "windDirection": 270.0,
+    "visibility": "6+",
+    "flightCategory": "VFR",
+    "observationTime": "2026-12-18T01:30:00.000Z",
+    "observationTimestamp": "2026-12-18T01:30:00+00:00",
+    "raw": "METAR LEPA 180130Z 27014KT 9999 FEW020 13/09 Q1012 NOSIG"
   },
   "globalPulse": {
     "population": {
-      "value": 8229019982,
-      "display": "8,229,019,982",
+      "value": 8229045134,
+      "display": "8,229,045,134",
       "source": "U.S. Census Bureau"
     },
     "co2": {
@@ -89,32 +89,32 @@
       "time": "2026-12-17T12:00:00Z"
     },
     "geomagnetic": {
-      "value": 0.3,
-      "display": "Kp 0.3",
+      "value": 2.3,
+      "display": "Kp 2.3",
       "source": "NOAA SWPC",
-      "time": "2026-12-17T18:00:00"
+      "time": "2026-12-17T21:00:00"
     }
   },
   "space": {
     "solarWind": {
-      "time": "2026-12-17T22:24:00Z",
-      "speed": 345.0
+      "time": "2026-12-18T01:35:00Z",
+      "speed": 354.0
     },
     "magneticField": {
-      "time": "2026-12-17T22:24:00Z",
+      "time": "2026-12-18T01:36:00Z",
       "bt": 5.0,
-      "bz": 5.0
+      "bz": 0.0
     },
     "kp": {
-      "time": "2026-12-17T18:00:00",
-      "kp": 0.33
+      "time": "2026-12-17T21:00:00",
+      "kp": 2.33
     },
     "aurora": {
-      "value": 25.0,
-      "display": "MAX 25.0%",
+      "value": 16.0,
+      "display": "MAX 16.0%",
       "source": "NOAA SWPC OVATION",
-      "observationTime": "2026-12-17T22:23:00Z",
-      "forecastTime": "2026-12-17T23:37:00Z"
+      "observationTime": "2026-12-18T01:32:00Z",
+      "forecastTime": "2026-12-18T02:47:00Z"
     },
     "flux10cm": {
       "time": "2026-12-17T20:00:00",
