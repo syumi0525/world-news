@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T18:43:16.262683+00:00",
+  "generatedAt": "2026-12-18T22:28:38.431763+00:00",
   "sources": {
     "weather": "AviationWeather.gov",
     "spaceWeather": "NOAA SWPC",
@@ -15,53 +15,53 @@
   },
   "mediaSignal1": {
     "source": "Wikimedia Commons",
-    "title": "File:Podiceps gallardoi(by Artin Hasanzadeh).jpg",
-    "artist": "نویسنده: هوش مصنوعی چت جی چی تی",
+    "title": "File:P16736coll5 792 large.jpg",
+    "artist": "California Sales Co. Publishing",
     "license": "Public domain",
     "rights": "CC0/Public Domain only; selected automatically for commercial-use safety.",
-    "page": "https://commons.wikimedia.org/wiki/File:Podiceps_gallardoi%28by_Artin_Hasanzadeh%29.jpg"
+    "page": "https://commons.wikimedia.org/wiki/File:P16736coll5_792_large.jpg"
   },
   "mediaSignal2": {
     "source": "NOAA GOES",
-    "name": "NOAA GOES-19 CONUS",
-    "url": "https://cdn.star.nesdis.noaa.gov/GOES19/ABI/CONUS/GEOCOLOR/1250x750.jpg"
+    "name": "NOAA GOES-18 CONUS",
+    "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/CONUS/GEOCOLOR/1250x750.jpg"
   },
   "atmosphere": {
-    "name": "KMNM",
-    "station": "KMNM",
-    "lat": 45.126,
-    "lon": -87.639,
+    "name": "DAAJ",
+    "station": "DAAJ",
+    "lat": 24.286,
+    "lon": 9.464,
     "weather": "No coded weather",
-    "temperature": -1.7,
-    "dewpoint": -8.9,
-    "windSpeed": 3.0,
-    "windDirection": 260.0,
-    "visibility": "10+",
+    "temperature": 9.0,
+    "dewpoint": -4.0,
+    "windSpeed": 4.0,
+    "windDirection": 90.0,
+    "visibility": "6+",
     "flightCategory": "VFR",
-    "observationTime": "2026-12-18T17:57:00.000Z",
-    "observationTimestamp": "2026-12-18T17:57:00+00:00",
-    "raw": "METAR KMNM 181757Z AUTO 26003KT 10SM BKN032 M02/M09 A3015 RMK AO2 SLP216 T10171089 11006 21061 58005 FZRANO $"
+    "observationTime": "2026-12-18T22:00:00.000Z",
+    "observationTimestamp": "2026-12-18T22:00:00+00:00",
+    "raw": "METAR DAAJ 182200Z 09004KT CAVOK 09/M04 Q1025"
   },
   "randomPlace": {
-    "name": "KTRM",
-    "station": "KTRM",
-    "lat": 33.6317,
-    "lon": -116.1641,
+    "name": "SPST",
+    "station": "SPST",
+    "lat": -6.509,
+    "lon": -76.373,
     "weather": "No coded weather",
-    "temperature": 16.1,
-    "dewpoint": 0.6,
-    "windSpeed": 0.0,
-    "windDirection": 0.0,
-    "visibility": "10+",
+    "temperature": 34.0,
+    "dewpoint": 23.0,
+    "windSpeed": 10.0,
+    "windDirection": 30.0,
+    "visibility": "6+",
     "flightCategory": "VFR",
-    "observationTime": "2026-12-18T17:52:00.000Z",
-    "observationTimestamp": "2026-12-18T17:52:00+00:00",
-    "raw": "METAR KTRM 181752Z AUTO 00000KT 10SM CLR 16/01 A3015 RMK AO2 SLP209 T01610006 10161 20011 51012 PWINO $"
+    "observationTime": "2026-12-18T22:00:00.000Z",
+    "observationTimestamp": "2026-12-18T22:00:00+00:00",
+    "raw": "METAR SPST 182200Z 03010KT 9999 FEW015 SCT100 34/23 Q1004 RMK TX36.5 PP000"
   },
   "globalPulse": {
     "population": {
-      "value": 8229179420,
-      "display": "8,229,179,420",
+      "value": 8229209011,
+      "display": "8,229,209,011",
       "source": "U.S. Census Bureau"
     },
     "co2": {
@@ -92,32 +92,32 @@
       "value": 1.0,
       "display": "Kp 1.0",
       "source": "NOAA SWPC",
-      "time": "2026-12-18T15:00:00"
+      "time": "2026-12-18T18:00:00"
     }
   },
   "space": {
     "solarWind": {
-      "time": "2026-12-18T18:38:00Z",
-      "speed": 313.0
+      "time": "2026-12-18T22:24:00Z",
+      "speed": 294.0
     },
     "magneticField": {
-      "time": "2026-12-18T18:38:00Z",
+      "time": "2026-12-18T22:24:00Z",
       "bt": 4.0,
       "bz": 0.0
     },
     "kp": {
-      "time": "2026-12-18T15:00:00",
+      "time": "2026-12-18T18:00:00",
       "kp": 1.0
     },
     "aurora": {
       "value": 21.0,
       "display": "MAX 21.0%",
       "source": "NOAA SWPC OVATION",
-      "observationTime": "2026-12-18T18:37:00Z",
-      "forecastTime": "2026-12-18T20:00:00Z"
+      "observationTime": "2026-12-18T22:22:00Z",
+      "forecastTime": "2026-12-18T23:48:00Z"
     },
     "flux10cm": {
-      "time": "2026-12-17T20:00:00",
+      "time": "2026-12-18T20:00:00",
       "flux": 86.0
     }
   }
