@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T01:40:28.433468+00:00",
+  "generatedAt": "2026-12-18T07:13:31.014853+00:00",
   "sources": {
     "weather": "AviationWeather.gov",
     "spaceWeather": "NOAA SWPC",
@@ -15,11 +15,11 @@
   },
   "mediaSignal1": {
     "source": "Wikimedia Commons",
-    "title": "File:Podiceps gallardoi(by Artin Hasanzadeh).jpg",
-    "artist": "نویسنده: هوش مصنوعی چت جی چی تی",
-    "license": "Public domain",
+    "title": "File:Kolas strret.jpg",
+    "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Infovishera&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Infovishera (page does not exist)\">Infovishera</a>",
+    "license": "CC0",
     "rights": "CC0/Public Domain only; selected automatically for commercial-use safety.",
-    "page": "https://commons.wikimedia.org/wiki/File:Podiceps_gallardoi%28by_Artin_Hasanzadeh%29.jpg"
+    "page": "https://commons.wikimedia.org/wiki/File:Kolas_strret.jpg"
   },
   "mediaSignal2": {
     "source": "NOAA GOES",
@@ -27,41 +27,41 @@
     "url": "https://cdn.star.nesdis.noaa.gov/GOES19/ABI/CONUS/GEOCOLOR/1250x750.jpg"
   },
   "atmosphere": {
-    "name": "K7S0",
-    "station": "K7S0",
-    "lat": 47.5676,
-    "lon": -114.0999,
+    "name": "KEHA",
+    "station": "KEHA",
+    "lat": 37.0012,
+    "lon": -101.8802,
     "weather": "No coded weather",
-    "temperature": 2.0,
-    "dewpoint": -2.0,
-    "windSpeed": 8.0,
-    "windDirection": 140.0,
+    "temperature": 0.4,
+    "dewpoint": -8.0,
+    "windSpeed": 15.0,
+    "windDirection": 350.0,
     "visibility": "10+",
     "flightCategory": "VFR",
-    "observationTime": "2026-12-18T01:35:00.000Z",
-    "observationTimestamp": "2026-12-18T01:35:00+00:00",
-    "raw": "METAR K7S0 180135Z AUTO 14008KT 10SM FEW032 OVC055 02/M02 A3018 RMK A01"
+    "observationTime": "2026-12-18T06:55:00.000Z",
+    "observationTimestamp": "2026-12-18T06:55:00+00:00",
+    "raw": "METAR KEHA 180655Z AUTO 35015KT 10SM CLR 00/M08 A3014 RMK AO2 T00041080"
   },
   "randomPlace": {
-    "name": "LEPA",
-    "station": "LEPA",
-    "lat": 39.561,
-    "lon": 2.737,
+    "name": "KHIF",
+    "station": "KHIF",
+    "lat": 41.111,
+    "lon": -111.962,
     "weather": "No coded weather",
-    "temperature": 13.0,
-    "dewpoint": 9.0,
-    "windSpeed": 14.0,
-    "windDirection": 270.0,
-    "visibility": "6+",
+    "temperature": -2.2,
+    "dewpoint": -9.1,
+    "windSpeed": 10.0,
+    "windDirection": 120.0,
+    "visibility": "10+",
     "flightCategory": "VFR",
-    "observationTime": "2026-12-18T01:30:00.000Z",
-    "observationTimestamp": "2026-12-18T01:30:00+00:00",
-    "raw": "METAR LEPA 180130Z 27014KT 9999 FEW020 13/09 Q1012 NOSIG"
+    "observationTime": "2026-12-18T06:55:00.000Z",
+    "observationTimestamp": "2026-12-18T06:55:00+00:00",
+    "raw": "METAR KHIF 180655Z 12010KT 10SM FEW095 M02/M09 A3034 RMK AO2A SLP289 T10221091 400301065"
   },
   "globalPulse": {
     "population": {
-      "value": 8229045134,
-      "display": "8,229,045,134",
+      "value": 8229088853,
+      "display": "8,229,088,853",
       "source": "U.S. Census Bureau"
     },
     "co2": {
@@ -83,38 +83,38 @@
       "source": "Solar geometry (global area split)"
     },
     "cloudCover": {
-      "value": 66.6,
-      "display": "66.6%",
+      "value": 64.8,
+      "display": "64.8%",
       "source": "NOAA/NCEP GFS Total Cloud Cover (TCDC)",
-      "time": "2026-12-17T12:00:00Z"
+      "time": "2026-12-18T00:00:00Z"
     },
     "geomagnetic": {
-      "value": 2.3,
-      "display": "Kp 2.3",
+      "value": 1.0,
+      "display": "Kp 1.0",
       "source": "NOAA SWPC",
-      "time": "2026-12-17T21:00:00"
+      "time": "2026-12-18T03:00:00"
     }
   },
   "space": {
     "solarWind": {
-      "time": "2026-12-18T01:35:00Z",
-      "speed": 354.0
+      "time": "2026-12-18T07:09:00Z",
+      "speed": 333.0
     },
     "magneticField": {
-      "time": "2026-12-18T01:36:00Z",
+      "time": "2026-12-18T07:09:00Z",
       "bt": 5.0,
-      "bz": 0.0
+      "bz": -2.0
     },
     "kp": {
-      "time": "2026-12-17T21:00:00",
-      "kp": 2.33
+      "time": "2026-12-18T03:00:00",
+      "kp": 1.0
     },
     "aurora": {
-      "value": 16.0,
-      "display": "MAX 16.0%",
+      "value": 24.0,
+      "display": "MAX 24.0%",
       "source": "NOAA SWPC OVATION",
-      "observationTime": "2026-12-18T01:32:00Z",
-      "forecastTime": "2026-12-18T02:47:00Z"
+      "observationTime": "2026-12-18T07:07:00Z",
+      "forecastTime": "2026-12-18T08:26:00Z"
     },
     "flux10cm": {
       "time": "2026-12-17T20:00:00",
