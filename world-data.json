@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T13:58:53.685247+00:00",
+  "generatedAt": "2026-12-18T18:43:16.262683+00:00",
   "sources": {
     "weather": "AviationWeather.gov",
     "spaceWeather": "NOAA SWPC",
@@ -15,11 +15,11 @@
   },
   "mediaSignal1": {
     "source": "Wikimedia Commons",
-    "title": "File:Botle ba dithaba tsa QwaQwa.jpg",
-    "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Ntsunong&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Ntsunong (page does not exist)\">Ntsunong</a>",
-    "license": "CC0",
+    "title": "File:Podiceps gallardoi(by Artin Hasanzadeh).jpg",
+    "artist": "نویسنده: هوش مصنوعی چت جی چی تی",
+    "license": "Public domain",
     "rights": "CC0/Public Domain only; selected automatically for commercial-use safety.",
-    "page": "https://commons.wikimedia.org/wiki/File:Botle_ba_dithaba_tsa_QwaQwa.jpg"
+    "page": "https://commons.wikimedia.org/wiki/File:Podiceps_gallardoi%28by_Artin_Hasanzadeh%29.jpg"
   },
   "mediaSignal2": {
     "source": "NOAA GOES",
@@ -27,41 +27,41 @@
     "url": "https://cdn.star.nesdis.noaa.gov/GOES19/ABI/CONUS/GEOCOLOR/1250x750.jpg"
   },
   "atmosphere": {
-    "name": "MMSM",
-    "station": "MMSM",
-    "lat": 19.763,
-    "lon": -99.002,
+    "name": "KMNM",
+    "station": "KMNM",
+    "lat": 45.126,
+    "lon": -87.639,
     "weather": "No coded weather",
-    "temperature": 3.0,
-    "dewpoint": 3.0,
-    "windSpeed": 0.0,
-    "windDirection": 0.0,
-    "visibility": "5",
-    "flightCategory": "MVFR",
-    "observationTime": "2026-12-18T12:47:00.000Z",
-    "observationTimestamp": "2026-12-18T12:47:00+00:00",
-    "raw": "METAR MMSM 181247Z 00000KT 5SM SKC 03/03 A3031 RMK HZY VSBY LWR S SW W BR"
+    "temperature": -1.7,
+    "dewpoint": -8.9,
+    "windSpeed": 3.0,
+    "windDirection": 260.0,
+    "visibility": "10+",
+    "flightCategory": "VFR",
+    "observationTime": "2026-12-18T17:57:00.000Z",
+    "observationTimestamp": "2026-12-18T17:57:00+00:00",
+    "raw": "METAR KMNM 181757Z AUTO 26003KT 10SM BKN032 M02/M09 A3015 RMK AO2 SLP216 T10171089 11006 21061 58005 FZRANO $"
   },
   "randomPlace": {
-    "name": "SLCO",
-    "station": "SLCO",
-    "lat": -11.04,
-    "lon": -68.782,
+    "name": "KTRM",
+    "station": "KTRM",
+    "lat": 33.6317,
+    "lon": -116.1641,
     "weather": "No coded weather",
-    "temperature": 28.0,
-    "dewpoint": 25.0,
-    "windSpeed": 6.0,
-    "windDirection": 350.0,
-    "visibility": "6+",
+    "temperature": 16.1,
+    "dewpoint": 0.6,
+    "windSpeed": 0.0,
+    "windDirection": 0.0,
+    "visibility": "10+",
     "flightCategory": "VFR",
-    "observationTime": "2026-12-18T13:00:00.000Z",
-    "observationTimestamp": "2026-12-18T13:00:00+00:00",
-    "raw": "METAR SLCO 181300Z 35006KT 9999 SCT006 BKN080 28/25 Q1009"
+    "observationTime": "2026-12-18T17:52:00.000Z",
+    "observationTimestamp": "2026-12-18T17:52:00+00:00",
+    "raw": "METAR KTRM 181752Z AUTO 00000KT 10SM CLR 16/01 A3015 RMK AO2 SLP209 T01610006 10161 20011 51012 PWINO $"
   },
   "globalPulse": {
     "population": {
-      "value": 8229142070,
-      "display": "8,229,142,070",
+      "value": 8229179420,
+      "display": "8,229,179,420",
       "source": "U.S. Census Bureau"
     },
     "co2": {
@@ -83,38 +83,38 @@
       "source": "Solar geometry (global area split)"
     },
     "cloudCover": {
-      "value": 65.6,
-      "display": "65.6%",
+      "value": 65.8,
+      "display": "65.8%",
       "source": "NOAA/NCEP GFS Total Cloud Cover (TCDC)",
-      "time": "2026-12-18T06:00:00Z"
+      "time": "2026-12-18T12:00:00Z"
     },
     "geomagnetic": {
-      "value": 0.7,
-      "display": "Kp 0.7",
+      "value": 1.0,
+      "display": "Kp 1.0",
       "source": "NOAA SWPC",
-      "time": "2026-12-18T09:00:00"
+      "time": "2026-12-18T15:00:00"
     }
   },
   "space": {
     "solarWind": {
-      "time": "2026-12-18T13:55:00Z",
+      "time": "2026-12-18T18:38:00Z",
       "speed": 313.0
     },
     "magneticField": {
-      "time": "2026-12-18T13:55:00Z",
-      "bt": 5.0,
-      "bz": -1.0
+      "time": "2026-12-18T18:38:00Z",
+      "bt": 4.0,
+      "bz": 0.0
     },
     "kp": {
-      "time": "2026-12-18T09:00:00",
-      "kp": 0.67
+      "time": "2026-12-18T15:00:00",
+      "kp": 1.0
     },
     "aurora": {
-      "value": 14.0,
-      "display": "MAX 14.0%",
+      "value": 21.0,
+      "display": "MAX 21.0%",
       "source": "NOAA SWPC OVATION",
-      "observationTime": "2026-12-18T13:53:00Z",
-      "forecastTime": "2026-12-18T15:14:00Z"
+      "observationTime": "2026-12-18T18:37:00Z",
+      "forecastTime": "2026-12-18T20:00:00Z"
     },
     "flux10cm": {
       "time": "2026-12-17T20:00:00",
