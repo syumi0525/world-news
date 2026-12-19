@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T22:28:38.431763+00:00",
+  "generatedAt": "2026-12-19T01:33:26.331631+00:00",
   "sources": {
     "weather": "AviationWeather.gov",
     "spaceWeather": "NOAA SWPC",
@@ -15,53 +15,53 @@
   },
   "mediaSignal1": {
     "source": "Wikimedia Commons",
-    "title": "File:P16736coll5 792 large.jpg",
-    "artist": "California Sales Co. Publishing",
-    "license": "Public domain",
+    "title": "File:Barangay Panicsican Multi-purpose Hall, La Union.jpg",
+    "artist": "<a href=\"//commons.wikimedia.org/wiki/User:8makilolw\" title=\"User:8makilolw\">8makilolw</a>",
+    "license": "CC0",
     "rights": "CC0/Public Domain only; selected automatically for commercial-use safety.",
-    "page": "https://commons.wikimedia.org/wiki/File:P16736coll5_792_large.jpg"
+    "page": "https://commons.wikimedia.org/wiki/File:Barangay_Panicsican_Multi-purpose_Hall%2C_La_Union.jpg"
   },
   "mediaSignal2": {
     "source": "NOAA GOES",
-    "name": "NOAA GOES-18 CONUS",
-    "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/CONUS/GEOCOLOR/1250x750.jpg"
+    "name": "NOAA GOES-19 CONUS",
+    "url": "https://cdn.star.nesdis.noaa.gov/GOES19/ABI/CONUS/GEOCOLOR/1250x750.jpg"
   },
   "atmosphere": {
-    "name": "DAAJ",
-    "station": "DAAJ",
-    "lat": 24.286,
-    "lon": 9.464,
+    "name": "LESA",
+    "station": "LESA",
+    "lat": 40.96,
+    "lon": -5.498,
     "weather": "No coded weather",
-    "temperature": 9.0,
-    "dewpoint": -4.0,
-    "windSpeed": 4.0,
-    "windDirection": 90.0,
-    "visibility": "6+",
+    "temperature": 10.0,
+    "dewpoint": 7.0,
+    "windSpeed": 15.0,
+    "windDirection": 220.0,
+    "visibility": "5.59",
     "flightCategory": "VFR",
-    "observationTime": "2026-12-18T22:00:00.000Z",
-    "observationTimestamp": "2026-12-18T22:00:00+00:00",
-    "raw": "METAR DAAJ 182200Z 09004KT CAVOK 09/M04 Q1025"
+    "observationTime": "2026-12-19T01:00:00.000Z",
+    "observationTimestamp": "2026-12-19T01:00:00+00:00",
+    "raw": "METAR LESA 190100Z AUTO 22015KT 9000 FEW022 OVC031 10/07 Q1009"
   },
   "randomPlace": {
-    "name": "SPST",
-    "station": "SPST",
-    "lat": -6.509,
-    "lon": -76.373,
-    "weather": "No coded weather",
-    "temperature": 34.0,
-    "dewpoint": 23.0,
-    "windSpeed": 10.0,
-    "windDirection": 30.0,
-    "visibility": "6+",
+    "name": "K08D",
+    "station": "K08D",
+    "lat": 48.3018,
+    "lon": -102.4042,
+    "weather": "UP",
+    "temperature": 3.0,
+    "dewpoint": 0.0,
+    "windSpeed": 13.0,
+    "windDirection": 240.0,
+    "visibility": "10+",
     "flightCategory": "VFR",
-    "observationTime": "2026-12-18T22:00:00.000Z",
-    "observationTimestamp": "2026-12-18T22:00:00+00:00",
-    "raw": "METAR SPST 182200Z 03010KT 9999 FEW015 SCT100 34/23 Q1004 RMK TX36.5 PP000"
+    "observationTime": "2026-12-19T01:15:00.000Z",
+    "observationTimestamp": "2026-12-19T01:15:00+00:00",
+    "raw": "METAR K08D 190115Z AUTO 24013G19KT 10SM -UP 03/M00 A2956 RMK AO2"
   },
   "globalPulse": {
     "population": {
-      "value": 8229209011,
-      "display": "8,229,209,011",
+      "value": 8229233242,
+      "display": "8,229,233,242",
       "source": "U.S. Census Bureau"
     },
     "co2": {
@@ -89,32 +89,32 @@
       "time": "2026-12-18T12:00:00Z"
     },
     "geomagnetic": {
-      "value": 1.0,
-      "display": "Kp 1.0",
+      "value": 0.7,
+      "display": "Kp 0.7",
       "source": "NOAA SWPC",
-      "time": "2026-12-18T18:00:00"
+      "time": "2026-12-18T21:00:00"
     }
   },
   "space": {
     "solarWind": {
-      "time": "2026-12-18T22:24:00Z",
+      "time": "2026-12-19T01:27:00Z",
       "speed": 294.0
     },
     "magneticField": {
-      "time": "2026-12-18T22:24:00Z",
+      "time": "2026-12-19T01:27:00Z",
       "bt": 4.0,
       "bz": 0.0
     },
     "kp": {
-      "time": "2026-12-18T18:00:00",
-      "kp": 1.0
+      "time": "2026-12-18T21:00:00",
+      "kp": 0.67
     },
     "aurora": {
       "value": 21.0,
       "display": "MAX 21.0%",
       "source": "NOAA SWPC OVATION",
-      "observationTime": "2026-12-18T22:22:00Z",
-      "forecastTime": "2026-12-18T23:48:00Z"
+      "observationTime": "2026-12-19T01:26:00Z",
+      "forecastTime": "2026-12-19T02:54:00Z"
     },
     "flux10cm": {
       "time": "2026-12-18T20:00:00",
