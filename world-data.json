@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T20:26:59.351818+00:00",
+  "generatedAt": "2026-12-19T23:17:31.506690+00:00",
   "sources": {
     "weather": "AviationWeather.gov",
     "spaceWeather": "NOAA SWPC",
@@ -15,11 +15,11 @@
   },
   "mediaSignal1": {
     "source": "Wikimedia Commons",
-    "title": "File:A creek meanders through the maritime forest.jpg",
-    "artist": "Hillebrand Steve, U.S. Fish and Wildlife Service",
-    "license": "Public domain",
+    "title": "File:Cordillera del Aramo (13736818533).jpg",
+    "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/44048553@N03\">Nacho</a>",
+    "license": "CC0",
     "rights": "CC0/Public Domain only; selected automatically for commercial-use safety.",
-    "page": "https://commons.wikimedia.org/wiki/File:A_creek_meanders_through_the_maritime_forest.jpg"
+    "page": "https://commons.wikimedia.org/wiki/File:Cordillera_del_Aramo_%2813736818533%29.jpg"
   },
   "mediaSignal2": {
     "source": "NOAA GOES",
@@ -27,41 +27,41 @@
     "url": "https://cdn.star.nesdis.noaa.gov/GOES19/ABI/CONUS/GEOCOLOR/1250x750.jpg"
   },
   "atmosphere": {
-    "name": "KIMS",
-    "station": "KIMS",
-    "lat": 38.7515,
-    "lon": -85.4689,
+    "name": "K1IN",
+    "station": "K1IN",
+    "lat": 48.34,
+    "lon": -102.3,
     "weather": "No coded weather",
-    "temperature": 5.0,
-    "dewpoint": -2.7,
-    "windSpeed": 11.0,
-    "windDirection": 180.0,
+    "temperature": -0.3,
+    "dewpoint": -4.0,
+    "windSpeed": 10.0,
+    "windDirection": 120.0,
     "visibility": "10+",
     "flightCategory": "VFR",
-    "observationTime": "2026-12-19T20:15:00.000Z",
-    "observationTimestamp": "2026-12-19T20:15:00+00:00",
-    "raw": "METAR KIMS 192015Z AUTO 18011KT 10SM CLR 05/M03 A3004 RMK AO2 T00501027"
+    "observationTime": "2026-12-19T22:55:00.000Z",
+    "observationTimestamp": "2026-12-19T22:55:00+00:00",
+    "raw": "METAR K1IN 192255Z AUTO 12010KT 10SM CLR M00/M04 A2956 RMK AO2 SLP035 T10031040 $"
   },
   "randomPlace": {
-    "name": "KMFR",
-    "station": "KMFR",
-    "lat": 42.375,
-    "lon": -122.877,
+    "name": "KNJM",
+    "station": "KNJM",
+    "lat": 34.694,
+    "lon": -77.029,
     "weather": "No coded weather",
-    "temperature": 10.0,
-    "dewpoint": 7.2,
-    "windSpeed": 0.0,
-    "windDirection": 0.0,
+    "temperature": 7.8,
+    "dewpoint": 2.2,
+    "windSpeed": 5.0,
+    "windDirection": 340.0,
     "visibility": "9",
     "flightCategory": "VFR",
-    "observationTime": "2026-12-19T19:53:00.000Z",
-    "observationTimestamp": "2026-12-19T19:53:00+00:00",
-    "raw": "METAR KMFR 191953Z 00000KT 9SM SCT049 BKN060 10/07 A3000 RMK AO2 SLP162 T01000072"
+    "observationTime": "2026-12-19T22:51:00.000Z",
+    "observationTimestamp": "2026-12-19T22:51:00+00:00",
+    "raw": "METAR KNJM 192251Z AUTO 34005KT 9SM CLR 08/02 A2996 RMK AO2 SLP148 T00780022 TSNO $"
   },
   "globalPulse": {
     "population": {
-      "value": 8229382062,
-      "display": "8,229,382,062",
+      "value": 8229404462,
+      "display": "8,229,404,462",
       "source": "U.S. Census Bureau"
     },
     "co2": {
@@ -89,36 +89,36 @@
       "time": "2026-12-19T12:00:00Z"
     },
     "geomagnetic": {
-      "value": 1.0,
-      "display": "Kp 1.0",
+      "value": 2.0,
+      "display": "Kp 2.0",
       "source": "NOAA SWPC",
-      "time": "2026-12-19T15:00:00"
+      "time": "2026-12-19T18:00:00"
     }
   },
   "space": {
     "solarWind": {
-      "time": "2026-12-19T20:21:00Z",
-      "speed": 426.0
+      "time": "2026-12-19T23:12:00Z",
+      "speed": 408.0
     },
     "magneticField": {
-      "time": "2026-12-19T20:21:00Z",
-      "bt": 7.0,
+      "time": "2026-12-19T23:12:00Z",
+      "bt": 6.0,
       "bz": 6.0
     },
     "kp": {
-      "time": "2026-12-19T15:00:00",
-      "kp": 1.0
+      "time": "2026-12-19T18:00:00",
+      "kp": 2.0
     },
     "aurora": {
-      "value": 24.0,
-      "display": "MAX 24.0%",
+      "value": 15.0,
+      "display": "MAX 15.0%",
       "source": "NOAA SWPC OVATION",
-      "observationTime": "2026-12-19T20:17:00Z",
-      "forecastTime": "2026-12-19T21:18:00Z"
+      "observationTime": "2026-12-19T23:12:00Z",
+      "forecastTime": "2026-12-20T00:15:00Z"
     },
     "flux10cm": {
-      "time": "2026-12-18T20:00:00",
-      "flux": 86.0
+      "time": "2026-12-19T20:00:00",
+      "flux": 84.0
     }
   }
 }
