@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T02:00:26.911230+00:00",
+  "generatedAt": "2026-12-20T07:54:16.995504+00:00",
   "sources": {
     "weather": "AviationWeather.gov",
     "spaceWeather": "NOAA SWPC",
@@ -15,53 +15,53 @@
   },
   "mediaSignal1": {
     "source": "Wikimedia Commons",
-    "title": "File:Alverstone Garden Village.2.jpg",
-    "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Shlumble&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Shlumble (page does not exist)\">Shlumble</a>",
-    "license": "CC0",
+    "title": "File:AuditorioITA.JPG",
+    "artist": "<a href=\"https://en.wikipedia.org/wiki/User:Berpasan\" class=\"extiw\" title=\"w:User:Berpasan\">Berpasan</a> (<a href=\"https://en.wikipedia.org/wiki/User_talk:Berpasan\" class=\"extiw\" title=\"w:User talk:Berpasan\">talk</a>) (<a href=\"https://en.wikipedia.org/wiki/Special:ListFiles/Berpasan\" class=\"extiw\" title=\"w:Special:ListFiles/Berpasan\">Uploads</a>)",
+    "license": "Public domain",
     "rights": "CC0/Public Domain only; selected automatically for commercial-use safety.",
-    "page": "https://commons.wikimedia.org/wiki/File:Alverstone_Garden_Village.2.jpg"
+    "page": "https://commons.wikimedia.org/wiki/File:AuditorioITA.JPG"
   },
   "mediaSignal2": {
     "source": "NOAA GOES",
-    "name": "NOAA GOES-19 CONUS",
-    "url": "https://cdn.star.nesdis.noaa.gov/GOES19/ABI/CONUS/GEOCOLOR/1250x750.jpg"
+    "name": "NOAA GOES-18 CONUS",
+    "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/CONUS/GEOCOLOR/1250x750.jpg"
   },
   "atmosphere": {
-    "name": "KAFP",
-    "station": "KAFP",
-    "lat": 35.0194,
-    "lon": -80.0784,
+    "name": "CXSH",
+    "station": "CXSH",
+    "lat": 46.564,
+    "lon": -72.733,
     "weather": "No coded weather",
-    "temperature": 2.2,
-    "dewpoint": -3.2,
+    "temperature": -11.9,
+    "dewpoint": -14.0,
     "windSpeed": 0.0,
     "windDirection": 0.0,
-    "visibility": "10+",
-    "flightCategory": "VFR",
-    "observationTime": "2026-12-20T01:55:00.000Z",
-    "observationTimestamp": "2026-12-20T01:55:00+00:00",
-    "raw": "METAR KAFP 200155Z AUTO 00000KT 10SM CLR 02/M03 A3011 RMK AO2 T00221032"
+    "visibility": "N/A",
+    "flightCategory": "null",
+    "observationTime": "2026-12-20T07:00:00.000Z",
+    "observationTimestamp": "2026-12-20T07:00:00+00:00",
+    "raw": "METAR CXSH 200700Z AUTO 00000KT M12/M14 RMK AO1 SLP176 T11191140 58011"
   },
   "randomPlace": {
-    "name": "K2M2",
-    "station": "K2M2",
-    "lat": 35.2372,
-    "lon": -87.2611,
+    "name": "KUVA",
+    "station": "KUVA",
+    "lat": 29.2135,
+    "lon": -99.743,
     "weather": "No coded weather",
-    "temperature": 0.0,
-    "dewpoint": -3.0,
-    "windSpeed": 0.0,
-    "windDirection": 0.0,
+    "temperature": 8.0,
+    "dewpoint": 1.1,
+    "windSpeed": 3.0,
+    "windDirection": 130.0,
     "visibility": "10+",
     "flightCategory": "VFR",
-    "observationTime": "2026-12-20T01:35:00.000Z",
-    "observationTimestamp": "2026-12-20T01:35:00+00:00",
-    "raw": "METAR K2M2 200135Z AUTO 00000KT 10SM CLR M00/M03 A3011 RMK A01"
+    "observationTime": "2026-12-20T07:35:00.000Z",
+    "observationTimestamp": "2026-12-20T07:35:00+00:00",
+    "raw": "METAR KUVA 200735Z AUTO 13003KT 10SM SCT130 08/01 A3005 RMK AO2 T00800011 $"
   },
   "globalPulse": {
     "population": {
-      "value": 8229425825,
-      "display": "8,229,425,825",
+      "value": 8229472266,
+      "display": "8,229,472,266",
       "source": "U.S. Census Bureau"
     },
     "co2": {
@@ -83,38 +83,38 @@
       "source": "Solar geometry (global area split)"
     },
     "cloudCover": {
-      "value": 64.2,
-      "display": "64.2%",
+      "value": 62.9,
+      "display": "62.9%",
       "source": "NOAA/NCEP GFS Total Cloud Cover (TCDC)",
-      "time": "2026-12-19T12:00:00Z"
+      "time": "2026-12-20T00:00:00Z"
     },
     "geomagnetic": {
-      "value": 1.3,
-      "display": "Kp 1.3",
+      "value": 1.0,
+      "display": "Kp 1.0",
       "source": "NOAA SWPC",
-      "time": "2026-12-19T21:00:00"
+      "time": "2026-12-20T03:00:00"
     }
   },
   "space": {
     "solarWind": {
-      "time": "2026-12-20T01:54:00Z",
-      "speed": 405.0
+      "time": "2026-12-20T07:49:00Z",
+      "speed": 392.0
     },
     "magneticField": {
-      "time": "2026-12-20T01:54:00Z",
-      "bt": 5.0,
-      "bz": -2.0
+      "time": "2026-12-20T07:50:00Z",
+      "bt": 4.0,
+      "bz": 2.0
     },
     "kp": {
-      "time": "2026-12-19T21:00:00",
-      "kp": 1.33
+      "time": "2026-12-20T03:00:00",
+      "kp": 1.0
     },
     "aurora": {
-      "value": 21.0,
-      "display": "MAX 21.0%",
+      "value": 14.0,
+      "display": "MAX 14.0%",
       "source": "NOAA SWPC OVATION",
-      "observationTime": "2026-12-20T01:52:00Z",
-      "forecastTime": "2026-12-20T02:56:00Z"
+      "observationTime": "2026-12-20T07:48:00Z",
+      "forecastTime": "2026-12-20T08:54:00Z"
     },
     "flux10cm": {
       "time": "2026-12-19T20:00:00",
