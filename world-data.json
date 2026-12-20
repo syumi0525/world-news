@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T18:16:40.125673+00:00",
+  "generatedAt": "2026-12-20T21:45:11.874308+00:00",
   "sources": {
     "weather": "AviationWeather.gov",
     "spaceWeather": "NOAA SWPC",
@@ -15,11 +15,11 @@
   },
   "mediaSignal1": {
     "source": "Wikimedia Commons",
-    "title": "File:Караванный мост в Измире 02.jpg",
-    "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Ford_Prefect_Photo&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Ford Prefect Photo (page does not exist)\">Ford Prefect Photo</a>",
-    "license": "CC0",
+    "title": "File:P16736coll5 792 large.jpg",
+    "artist": "California Sales Co. Publishing",
+    "license": "Public domain",
     "rights": "CC0/Public Domain only; selected automatically for commercial-use safety.",
-    "page": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D1%80%D0%B0%D0%B2%D0%B0%D0%BD%D0%BD%D1%8B%D0%B9_%D0%BC%D0%BE%D1%81%D1%82_%D0%B2_%D0%98%D0%B7%D0%BC%D0%B8%D1%80%D0%B5_02.jpg"
+    "page": "https://commons.wikimedia.org/wiki/File:P16736coll5_792_large.jpg"
   },
   "mediaSignal2": {
     "source": "NOAA GOES",
@@ -27,41 +27,41 @@
     "url": "https://cdn.star.nesdis.noaa.gov/GOES19/ABI/CONUS/GEOCOLOR/1250x750.jpg"
   },
   "atmosphere": {
-    "name": "KFGX",
-    "station": "KFGX",
-    "lat": 38.5383,
-    "lon": -83.7467,
+    "name": "KS32",
+    "station": "KS32",
+    "lat": 47.424,
+    "lon": -98.11,
     "weather": "No coded weather",
-    "temperature": 8.6,
-    "dewpoint": -0.6,
-    "windSpeed": 13.0,
-    "windDirection": 220.0,
-    "visibility": "10+",
+    "temperature": 2.0,
+    "dewpoint": -10.2,
+    "windSpeed": 15.0,
+    "windDirection": 290.0,
+    "visibility": "9",
     "flightCategory": "VFR",
-    "observationTime": "2026-12-20T17:55:00.000Z",
-    "observationTimestamp": "2026-12-20T17:55:00+00:00",
-    "raw": "METAR KFGX 201755Z AUTO 22013G16KT 10SM CLR 09/M01 A3000 RMK AO2 T00861006 10088 21002"
+    "observationTime": "2026-12-20T21:35:00.000Z",
+    "observationTimestamp": "2026-12-20T21:35:00+00:00",
+    "raw": "METAR KS32 202135Z AUTO 29015KT 9SM CLR 02/M10 A2981 RMK AO2 T00201102"
   },
   "randomPlace": {
-    "name": "KGDK",
-    "station": "KGDK",
-    "lat": 39.6935,
-    "lon": -83.9896,
+    "name": "OIZB",
+    "station": "OIZB",
+    "lat": 31.094,
+    "lon": 61.546,
     "weather": "No coded weather",
-    "temperature": 8.0,
-    "dewpoint": 0.0,
-    "windSpeed": 10.0,
-    "windDirection": 220.0,
-    "visibility": "10+",
+    "temperature": 4.0,
+    "dewpoint": -3.0,
+    "windSpeed": 19.0,
+    "windDirection": 330.0,
+    "visibility": "6+",
     "flightCategory": "VFR",
-    "observationTime": "2026-12-20T17:55:00.000Z",
-    "observationTimestamp": "2026-12-20T17:55:00+00:00",
-    "raw": "METAR KGDK 201755Z AUTO 22010KT 10SM CLR 08/00 A2991 RMK AO2"
+    "observationTime": "2026-12-20T21:00:00.000Z",
+    "observationTimestamp": "2026-12-20T21:00:00+00:00",
+    "raw": "METAR OIZB 202100Z 33019KT CAVOK 04/M03 Q1029"
   },
   "globalPulse": {
     "population": {
-      "value": 8229554004,
-      "display": "8,229,554,004",
+      "value": 8229581377,
+      "display": "8,229,581,377",
       "source": "U.S. Census Bureau"
     },
     "co2": {
@@ -89,36 +89,36 @@
       "time": "2026-12-20T12:00:00Z"
     },
     "geomagnetic": {
-      "value": 1.0,
-      "display": "Kp 1.0",
+      "value": 1.3,
+      "display": "Kp 1.3",
       "source": "NOAA SWPC",
-      "time": "2026-12-20T15:00:00"
+      "time": "2026-12-20T18:00:00"
     }
   },
   "space": {
     "solarWind": {
-      "time": "2026-12-20T18:11:00Z",
-      "speed": 330.0
+      "time": "2026-12-20T21:40:00Z",
+      "speed": 344.0
     },
     "magneticField": {
-      "time": "2026-12-20T18:11:00Z",
+      "time": "2026-12-20T21:40:00Z",
       "bt": 7.0,
-      "bz": 1.0
+      "bz": -5.0
     },
     "kp": {
-      "time": "2026-12-20T15:00:00",
-      "kp": 1.0
+      "time": "2026-12-20T18:00:00",
+      "kp": 1.33
     },
     "aurora": {
-      "value": 19.0,
-      "display": "MAX 19.0%",
+      "value": 30.0,
+      "display": "MAX 30.0%",
       "source": "NOAA SWPC OVATION",
-      "observationTime": "2026-12-20T18:07:00Z",
-      "forecastTime": "2026-12-20T19:25:00Z"
+      "observationTime": "2026-12-20T21:38:00Z",
+      "forecastTime": "2026-12-20T22:52:00Z"
     },
     "flux10cm": {
-      "time": "2026-12-19T20:00:00",
-      "flux": 84.0
+      "time": "2026-12-20T20:00:00",
+      "flux": 82.0
     }
   }
 }
