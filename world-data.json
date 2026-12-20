@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T14:03:38.785822+00:00",
+  "generatedAt": "2026-12-20T18:16:40.125673+00:00",
   "sources": {
     "weather": "AviationWeather.gov",
     "spaceWeather": "NOAA SWPC",
@@ -15,11 +15,11 @@
   },
   "mediaSignal1": {
     "source": "Wikimedia Commons",
-    "title": "File:Squirrel on tree 12 17 26.jpg",
-    "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Jeffery_111_yt&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Jeffery 111 yt (page does not exist)\">Jeffery 111 yt</a>",
+    "title": "File:Караванный мост в Измире 02.jpg",
+    "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Ford_Prefect_Photo&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Ford Prefect Photo (page does not exist)\">Ford Prefect Photo</a>",
     "license": "CC0",
     "rights": "CC0/Public Domain only; selected automatically for commercial-use safety.",
-    "page": "https://commons.wikimedia.org/wiki/File:Squirrel_on_tree_12_17_26.jpg"
+    "page": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D1%80%D0%B0%D0%B2%D0%B0%D0%BD%D0%BD%D1%8B%D0%B9_%D0%BC%D0%BE%D1%81%D1%82_%D0%B2_%D0%98%D0%B7%D0%BC%D0%B8%D1%80%D0%B5_02.jpg"
   },
   "mediaSignal2": {
     "source": "NOAA GOES",
@@ -27,41 +27,41 @@
     "url": "https://cdn.star.nesdis.noaa.gov/GOES19/ABI/CONUS/GEOCOLOR/1250x750.jpg"
   },
   "atmosphere": {
-    "name": "KSIY",
-    "station": "KSIY",
-    "lat": 41.7737,
-    "lon": -122.4683,
+    "name": "KFGX",
+    "station": "KFGX",
+    "lat": 38.5383,
+    "lon": -83.7467,
     "weather": "No coded weather",
-    "temperature": 10.0,
-    "dewpoint": 2.2,
-    "windSpeed": 20.0,
-    "windDirection": 160.0,
+    "temperature": 8.6,
+    "dewpoint": -0.6,
+    "windSpeed": 13.0,
+    "windDirection": 220.0,
     "visibility": "10+",
     "flightCategory": "VFR",
-    "observationTime": "2026-12-20T13:53:00.000Z",
-    "observationTimestamp": "2026-12-20T13:53:00+00:00",
-    "raw": "METAR KSIY 201353Z AUTO 16020G31KT 10SM CLR 10/02 A2965 RMK AO2 PK WND 17032/1323 SLP046 T01000022"
+    "observationTime": "2026-12-20T17:55:00.000Z",
+    "observationTimestamp": "2026-12-20T17:55:00+00:00",
+    "raw": "METAR KFGX 201755Z AUTO 22013G16KT 10SM CLR 09/M01 A3000 RMK AO2 T00861006 10088 21002"
   },
   "randomPlace": {
-    "name": "KPEZ",
-    "station": "KPEZ",
-    "lat": 28.9561,
-    "lon": -98.5184,
+    "name": "KGDK",
+    "station": "KGDK",
+    "lat": 39.6935,
+    "lon": -83.9896,
     "weather": "No coded weather",
-    "temperature": 11.7,
-    "dewpoint": 5.7,
-    "windSpeed": 0.0,
-    "windDirection": 0.0,
+    "temperature": 8.0,
+    "dewpoint": 0.0,
+    "windSpeed": 10.0,
+    "windDirection": 220.0,
     "visibility": "10+",
-    "flightCategory": "MVFR",
-    "observationTime": "2026-12-20T13:55:00.000Z",
-    "observationTimestamp": "2026-12-20T13:55:00+00:00",
-    "raw": "METAR KPEZ 201355Z AUTO 00000KT 10SM SCT023 BKN028 OVC039 12/06 A3006 RMK AO2 T01170057"
+    "flightCategory": "VFR",
+    "observationTime": "2026-12-20T17:55:00.000Z",
+    "observationTimestamp": "2026-12-20T17:55:00+00:00",
+    "raw": "METAR KGDK 201755Z AUTO 22010KT 10SM CLR 08/00 A2991 RMK AO2"
   },
   "globalPulse": {
     "population": {
-      "value": 8229520759,
-      "display": "8,229,520,759",
+      "value": 8229554004,
+      "display": "8,229,554,004",
       "source": "U.S. Census Bureau"
     },
     "co2": {
@@ -83,38 +83,38 @@
       "source": "Solar geometry (global area split)"
     },
     "cloudCover": {
-      "value": 64.1,
-      "display": "64.1%",
+      "value": 64.8,
+      "display": "64.8%",
       "source": "NOAA/NCEP GFS Total Cloud Cover (TCDC)",
-      "time": "2026-12-20T06:00:00Z"
+      "time": "2026-12-20T12:00:00Z"
     },
     "geomagnetic": {
-      "value": 0.3,
-      "display": "Kp 0.3",
+      "value": 1.0,
+      "display": "Kp 1.0",
       "source": "NOAA SWPC",
-      "time": "2026-12-20T09:00:00"
+      "time": "2026-12-20T15:00:00"
     }
   },
   "space": {
     "solarWind": {
-      "time": "2026-12-20T13:58:00Z",
-      "speed": 358.0
+      "time": "2026-12-20T18:11:00Z",
+      "speed": 330.0
     },
     "magneticField": {
-      "time": "2026-12-20T13:58:00Z",
-      "bt": 3.0,
+      "time": "2026-12-20T18:11:00Z",
+      "bt": 7.0,
       "bz": 1.0
     },
     "kp": {
-      "time": "2026-12-20T09:00:00",
-      "kp": 0.33
+      "time": "2026-12-20T15:00:00",
+      "kp": 1.0
     },
     "aurora": {
-      "value": 17.0,
-      "display": "MAX 17.0%",
+      "value": 19.0,
+      "display": "MAX 19.0%",
       "source": "NOAA SWPC OVATION",
-      "observationTime": "2026-12-20T13:57:00Z",
-      "forecastTime": "2026-12-20T15:10:00Z"
+      "observationTime": "2026-12-20T18:07:00Z",
+      "forecastTime": "2026-12-20T19:25:00Z"
     },
     "flux10cm": {
       "time": "2026-12-19T20:00:00",
