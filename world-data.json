@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T00:46:03.350404+00:00",
+  "generatedAt": "2026-12-21T06:27:36.969279+00:00",
   "sources": {
     "weather": "AviationWeather.gov",
     "spaceWeather": "NOAA SWPC",
@@ -15,53 +15,53 @@
   },
   "mediaSignal1": {
     "source": "Wikimedia Commons",
-    "title": "File:Belem - Consulate Office Building - 1972 - DPLA - ba46ac61d1eb0ff7e68ac9df87e3dd69.jpg",
-    "artist": "Department of State. Office of the Undersecretary for Management. Bureau of Overseas Buildings Operations. (2001)",
+    "title": "File:P16736coll5 792 large.jpg",
+    "artist": "California Sales Co. Publishing",
     "license": "Public domain",
     "rights": "CC0/Public Domain only; selected automatically for commercial-use safety.",
-    "page": "https://commons.wikimedia.org/wiki/File:Belem_-_Consulate_Office_Building_-_1972_-_DPLA_-_ba46ac61d1eb0ff7e68ac9df87e3dd69.jpg"
+    "page": "https://commons.wikimedia.org/wiki/File:P16736coll5_792_large.jpg"
   },
   "mediaSignal2": {
     "source": "NOAA GOES",
-    "name": "NOAA GOES-18 CONUS",
-    "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/CONUS/GEOCOLOR/1250x750.jpg"
+    "name": "NOAA GOES-19 CONUS",
+    "url": "https://cdn.star.nesdis.noaa.gov/GOES19/ABI/CONUS/GEOCOLOR/1250x750.jpg"
   },
   "atmosphere": {
-    "name": "KEFT",
-    "station": "KEFT",
-    "lat": 42.6196,
-    "lon": -89.5931,
+    "name": "WAMM",
+    "station": "WAMM",
+    "lat": 1.541,
+    "lon": 124.926,
     "weather": "No coded weather",
-    "temperature": 6.1,
-    "dewpoint": 0.5,
-    "windSpeed": 7.0,
-    "windDirection": 300.0,
-    "visibility": "10+",
+    "temperature": 29.0,
+    "dewpoint": 25.0,
+    "windSpeed": 3.0,
+    "windDirection": 0.0,
+    "visibility": "6+",
     "flightCategory": "VFR",
-    "observationTime": "2026-12-21T00:35:00.000Z",
-    "observationTimestamp": "2026-12-21T00:35:00+00:00",
-    "raw": "METAR KEFT 210035Z AUTO 30007KT 10SM CLR 06/01 A2981 RMK AO2 T00610005 TSNO"
+    "observationTime": "2026-12-21T06:00:00.000Z",
+    "observationTimestamp": "2026-12-21T06:00:00+00:00",
+    "raw": "METAR WAMM 210600Z VRB03KT 9999 SCT018 29/25 Q1011 NOSIG"
   },
   "randomPlace": {
-    "name": "KJEF",
-    "station": "KJEF",
-    "lat": 38.5945,
-    "lon": -92.1567,
+    "name": "VVPQ",
+    "station": "VVPQ",
+    "lat": 10.169,
+    "lon": 103.995,
     "weather": "No coded weather",
-    "temperature": 15.0,
-    "dewpoint": 0.0,
-    "windSpeed": 0.0,
-    "windDirection": 0.0,
-    "visibility": "10+",
+    "temperature": 31.0,
+    "dewpoint": 21.0,
+    "windSpeed": 13.0,
+    "windDirection": 50.0,
+    "visibility": "6+",
     "flightCategory": "VFR",
-    "observationTime": "2026-12-20T23:53:00.000Z",
-    "observationTimestamp": "2026-12-20T23:53:00+00:00",
-    "raw": "METAR KJEF 202353Z 00000KT 10SM CLR 15/00 A2987 RMK AO2 SLP106 T01500000 10189 20150 53021"
+    "observationTime": "2026-12-21T06:00:00.000Z",
+    "observationTimestamp": "2026-12-21T06:00:00+00:00",
+    "raw": "METAR VVPQ 210600Z 05013KT 010V070 CAVOK 31/21 Q1012 TEMPO 05020G32KT"
   },
   "globalPulse": {
     "population": {
-      "value": 8229605098,
-      "display": "8,229,605,098",
+      "value": 8229649938,
+      "display": "8,229,649,938",
       "source": "U.S. Census Bureau"
     },
     "co2": {
@@ -86,35 +86,35 @@
       "value": 64.8,
       "display": "64.8%",
       "source": "NOAA/NCEP GFS Total Cloud Cover (TCDC)",
-      "time": "2026-12-20T12:00:00Z"
+      "time": "2026-12-21T00:00:00Z"
     },
     "geomagnetic": {
-      "value": 3.0,
-      "display": "Kp 3.0",
+      "value": 2.3,
+      "display": "Kp 2.3",
       "source": "NOAA SWPC",
-      "time": "2026-12-20T21:00:00"
+      "time": "2026-12-21T03:00:00"
     }
   },
   "space": {
     "solarWind": {
-      "time": "2026-12-21T00:41:00Z",
-      "speed": 353.0
+      "time": "2026-12-21T06:23:00Z",
+      "speed": 378.0
     },
     "magneticField": {
-      "time": "2026-12-21T00:41:00Z",
-      "bt": 5.0,
-      "bz": 5.0
+      "time": "2026-12-21T06:23:00Z",
+      "bt": 7.0,
+      "bz": 3.0
     },
     "kp": {
-      "time": "2026-12-20T21:00:00",
-      "kp": 3.0
+      "time": "2026-12-21T03:00:00",
+      "kp": 2.33
     },
     "aurora": {
-      "value": 22.0,
-      "display": "MAX 22.0%",
+      "value": 19.0,
+      "display": "MAX 19.0%",
       "source": "NOAA SWPC OVATION",
-      "observationTime": "2026-12-21T00:37:00Z",
-      "forecastTime": "2026-12-21T01:51:00Z"
+      "observationTime": "2026-12-21T06:17:00Z",
+      "forecastTime": "2026-12-21T07:26:00Z"
     },
     "flux10cm": {
       "time": "2026-12-20T20:00:00",
