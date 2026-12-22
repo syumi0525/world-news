@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T17:44:20.966733+00:00",
+  "generatedAt": "2026-12-22T22:30:36.880928+00:00",
   "sources": {
     "weather": "AviationWeather.gov",
     "spaceWeather": "NOAA SWPC",
@@ -15,11 +15,11 @@
   },
   "mediaSignal1": {
     "source": "Wikimedia Commons",
-    "title": "File:500px photo (179745421).jpeg",
-    "artist": "<div class=\"fn value\">\n<a rel=\"nofollow\" class=\"external text\" href=\"https://500px.com/Fanni666\">Gyori Fanni</a></div>",
+    "title": "File:Am Ludwigskanal bei Schwarzenbruck.jpg",
+    "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Peukerthomas1&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Peukerthomas1 (page does not exist)\">Peukerthomas1</a>",
     "license": "CC0",
     "rights": "CC0/Public Domain only; selected automatically for commercial-use safety.",
-    "page": "https://commons.wikimedia.org/wiki/File:500px_photo_%28179745421%29.jpeg"
+    "page": "https://commons.wikimedia.org/wiki/File:Am_Ludwigskanal_bei_Schwarzenbruck.jpg"
   },
   "mediaSignal2": {
     "source": "NOAA GOES",
@@ -27,41 +27,41 @@
     "url": "https://cdn.star.nesdis.noaa.gov/GOES19/ABI/CONUS/GEOCOLOR/1250x750.jpg"
   },
   "atmosphere": {
-    "name": "KEDN",
-    "station": "KEDN",
-    "lat": 31.299,
-    "lon": -85.9,
+    "name": "KP33",
+    "station": "KP33",
+    "lat": 32.245,
+    "lon": -109.895,
     "weather": "No coded weather",
-    "temperature": 15.0,
-    "dewpoint": 11.5,
-    "windSpeed": 7.0,
-    "windDirection": 130.0,
+    "temperature": 8.0,
+    "dewpoint": -5.0,
+    "windSpeed": 18.0,
+    "windDirection": 260.0,
     "visibility": "10+",
     "flightCategory": "VFR",
-    "observationTime": "2026-12-22T17:35:00.000Z",
-    "observationTimestamp": "2026-12-22T17:35:00+00:00",
-    "raw": "METAR KEDN 221735Z AUTO 13007KT 10SM SCT010 BKN048 OVC055 15/12 A3002 RMK AO1 T01500115"
+    "observationTime": "2026-12-22T22:16:00.000Z",
+    "observationTimestamp": "2026-12-22T22:16:00+00:00",
+    "raw": "METAR KP33 222216Z AUTO 26018G28KT 10SM BKN065 BKN075 08/M05 A2979 RMK AO2"
   },
   "randomPlace": {
-    "name": "KIND",
-    "station": "KIND",
-    "lat": 39.7252,
-    "lon": -86.2816,
-    "weather": "No coded weather",
-    "temperature": 14.4,
-    "dewpoint": 7.8,
-    "windSpeed": 15.0,
-    "windDirection": 190.0,
-    "visibility": "10+",
-    "flightCategory": "MVFR",
-    "observationTime": "2026-12-22T17:20:00.000Z",
-    "observationTimestamp": "2026-12-22T17:20:00+00:00",
-    "raw": "SPECI KIND 221720Z 19015KT 10SM BKN029 BKN045 14/08 A2986 RMK AO2 T01440078"
+    "name": "CYQV",
+    "station": "CYQV",
+    "lat": 51.26,
+    "lon": -102.461,
+    "weather": "-SN",
+    "temperature": -10.0,
+    "dewpoint": -12.0,
+    "windSpeed": 12.0,
+    "windDirection": 360.0,
+    "visibility": "1.25",
+    "flightCategory": "IFR",
+    "observationTime": "2026-12-22T22:00:00.000Z",
+    "observationTimestamp": "2026-12-22T22:00:00+00:00",
+    "raw": "METAR CYQV 222200Z AUTO 36012G19KT 1 1/4SM -SN BKN021 OVC037 M10/M12 A2959 RMK SLP060"
   },
   "globalPulse": {
     "population": {
-      "value": 8229927829,
-      "display": "8,229,927,829",
+      "value": 8229965409,
+      "display": "8,229,965,409",
       "source": "U.S. Census Bureau"
     },
     "co2": {
@@ -89,36 +89,36 @@
       "time": "2026-12-22T12:00:00Z"
     },
     "geomagnetic": {
-      "value": 0.3,
-      "display": "Kp 0.3",
+      "value": 0.7,
+      "display": "Kp 0.7",
       "source": "NOAA SWPC",
-      "time": "2026-12-22T12:00:00"
+      "time": "2026-12-22T18:00:00"
     }
   },
   "space": {
     "solarWind": {
-      "time": "2026-12-22T17:40:00Z",
-      "speed": 310.0
+      "time": "2026-12-22T22:22:00Z",
+      "speed": 312.0
     },
     "magneticField": {
-      "time": "2026-12-22T17:40:00Z",
+      "time": "2026-12-22T22:22:00Z",
       "bt": 2.0,
       "bz": -1.0
     },
     "kp": {
-      "time": "2026-12-22T12:00:00",
-      "kp": 0.33
+      "time": "2026-12-22T18:00:00",
+      "kp": 0.67
     },
     "aurora": {
       "value": 18.0,
       "display": "MAX 18.0%",
       "source": "NOAA SWPC OVATION",
-      "observationTime": "2026-12-22T17:37:00Z",
-      "forecastTime": "2026-12-22T19:00:00Z"
+      "observationTime": "2026-12-22T22:17:00Z",
+      "forecastTime": "2026-12-22T23:39:00Z"
     },
     "flux10cm": {
-      "time": "2026-12-21T20:00:00",
-      "flux": 84.0
+      "time": "2026-12-22T20:00:00",
+      "flux": 87.0
     }
   }
 }
