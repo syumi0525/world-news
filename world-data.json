@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T22:53:29.458183+00:00",
+  "generatedAt": "2026-12-22T03:40:16.582066+00:00",
   "sources": {
     "weather": "AviationWeather.gov",
     "spaceWeather": "NOAA SWPC",
@@ -15,53 +15,53 @@
   },
   "mediaSignal1": {
     "source": "Wikimedia Commons",
-    "title": "File:Chirchiq kanali 01.jpg",
-    "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Sevindikovna_Feruza&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Sevindikovna Feruza (page does not exist)\">Sevindikovna Feruza</a>",
+    "title": "File:Morondava Ville 08.jpg",
+    "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Lalinah\" title=\"User:Lalinah\">Lalinah</a>",
     "license": "CC0",
     "rights": "CC0/Public Domain only; selected automatically for commercial-use safety.",
-    "page": "https://commons.wikimedia.org/wiki/File:Chirchiq_kanali_01.jpg"
+    "page": "https://commons.wikimedia.org/wiki/File:Morondava_Ville_08.jpg"
   },
   "mediaSignal2": {
     "source": "NOAA GOES",
-    "name": "NOAA GOES-18 CONUS",
-    "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/CONUS/GEOCOLOR/1250x750.jpg"
+    "name": "NOAA GOES-19 CONUS",
+    "url": "https://cdn.star.nesdis.noaa.gov/GOES19/ABI/CONUS/GEOCOLOR/1250x750.jpg"
   },
   "atmosphere": {
-    "name": "PHNY",
-    "station": "PHNY",
-    "lat": 20.783,
-    "lon": -156.955,
+    "name": "EGGD",
+    "station": "EGGD",
+    "lat": 51.383,
+    "lon": -2.719,
     "weather": "No coded weather",
-    "temperature": 22.0,
-    "dewpoint": 17.0,
-    "windSpeed": 19.0,
-    "windDirection": 50.0,
-    "visibility": "10+",
-    "flightCategory": "MVFR",
-    "observationTime": "2026-12-21T22:37:00.000Z",
-    "observationTimestamp": "2026-12-21T22:37:00+00:00",
-    "raw": "SPECI PHNY 212237Z AUTO 05019G24KT 10SM BKN028 22/17 A3010 RMK AO2 PK WND 04027/2200 $"
+    "temperature": 4.0,
+    "dewpoint": 3.0,
+    "windSpeed": 8.0,
+    "windDirection": 260.0,
+    "visibility": "6+",
+    "flightCategory": "VFR",
+    "observationTime": "2026-12-22T03:20:00.000Z",
+    "observationTimestamp": "2026-12-22T03:20:00+00:00",
+    "raw": "METAR EGGD 220320Z AUTO 26008KT 9999 NCD 04/03 Q1004"
   },
   "randomPlace": {
-    "name": "UTDK",
-    "station": "UTDK",
-    "lat": 37.988,
-    "lon": 69.805,
-    "weather": "BR",
-    "temperature": -4.0,
-    "dewpoint": -4.0,
-    "windSpeed": 2.0,
-    "windDirection": 0.0,
-    "visibility": "3.11",
-    "flightCategory": "LIFR",
-    "observationTime": "2026-12-21T22:30:00.000Z",
-    "observationTimestamp": "2026-12-21T22:30:00+00:00",
-    "raw": "METAR UTDK 212230Z VRB01MPS 5000 BR OVC004 M04/M04 Q1034 R01/09//70 RMK QBB120 QFE717/0956"
+    "name": "CYVP",
+    "station": "CYVP",
+    "lat": 58.1,
+    "lon": -68.415,
+    "weather": "-SN",
+    "temperature": -15.0,
+    "dewpoint": -17.0,
+    "windSpeed": 4.0,
+    "windDirection": 300.0,
+    "visibility": "15",
+    "flightCategory": "MVFR",
+    "observationTime": "2026-12-22T03:00:00.000Z",
+    "observationTimestamp": "2026-12-22T03:00:00+00:00",
+    "raw": "METAR CYVP 220300Z 30004KT 15SM -SN OVC014 M15/M17 A3005 RMK ST8 SLP183"
   },
   "globalPulse": {
     "population": {
-      "value": 8229779377,
-      "display": "8,229,779,377",
+      "value": 8229817027,
+      "display": "8,229,817,027",
       "source": "U.S. Census Bureau"
     },
     "co2": {
@@ -83,38 +83,38 @@
       "source": "Solar geometry (global area split)"
     },
     "cloudCover": {
-      "value": 65.9,
-      "display": "65.9%",
+      "value": 64.5,
+      "display": "64.5%",
       "source": "NOAA/NCEP GFS Total Cloud Cover (TCDC)",
-      "time": "2026-12-21T12:00:00Z"
+      "time": "2026-12-22T00:00:00Z"
     },
     "geomagnetic": {
-      "value": 2.0,
-      "display": "Kp 2.0",
+      "value": 0.3,
+      "display": "Kp 0.3",
       "source": "NOAA SWPC",
-      "time": "2026-12-21T18:00:00"
+      "time": "2026-12-22T00:00:00"
     }
   },
   "space": {
     "solarWind": {
-      "time": "2026-12-21T22:48:00Z",
-      "speed": 336.0
+      "time": "2026-12-22T03:34:00Z",
+      "speed": 320.0
     },
     "magneticField": {
-      "time": "2026-12-21T22:48:00Z",
-      "bt": 3.0,
-      "bz": -1.0
+      "time": "2026-12-22T03:34:00Z",
+      "bt": 1.0,
+      "bz": 0.0
     },
     "kp": {
-      "time": "2026-12-21T18:00:00",
-      "kp": 2.0
+      "time": "2026-12-22T00:00:00",
+      "kp": 0.33
     },
     "aurora": {
-      "value": 21.0,
-      "display": "MAX 21.0%",
+      "value": 18.0,
+      "display": "MAX 18.0%",
       "source": "NOAA SWPC OVATION",
-      "observationTime": "2026-12-21T22:46:00Z",
-      "forecastTime": "2026-12-22T00:03:00Z"
+      "observationTime": "2026-12-22T03:32:00Z",
+      "forecastTime": "2026-12-22T04:53:00Z"
     },
     "flux10cm": {
       "time": "2026-12-21T20:00:00",
