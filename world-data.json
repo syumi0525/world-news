@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T10:48:36.221692+00:00",
+  "generatedAt": "2026-12-22T17:44:20.966733+00:00",
   "sources": {
     "weather": "AviationWeather.gov",
     "spaceWeather": "NOAA SWPC",
@@ -15,53 +15,53 @@
   },
   "mediaSignal1": {
     "source": "Wikimedia Commons",
-    "title": "File:500px photo (168208635).jpeg",
+    "title": "File:500px photo (179745421).jpeg",
     "artist": "<div class=\"fn value\">\n<a rel=\"nofollow\" class=\"external text\" href=\"https://500px.com/Fanni666\">Gyori Fanni</a></div>",
     "license": "CC0",
     "rights": "CC0/Public Domain only; selected automatically for commercial-use safety.",
-    "page": "https://commons.wikimedia.org/wiki/File:500px_photo_%28168208635%29.jpeg"
+    "page": "https://commons.wikimedia.org/wiki/File:500px_photo_%28179745421%29.jpeg"
   },
   "mediaSignal2": {
     "source": "NOAA GOES",
-    "name": "NOAA GOES-18 CONUS",
-    "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/CONUS/GEOCOLOR/1250x750.jpg"
+    "name": "NOAA GOES-19 CONUS",
+    "url": "https://cdn.star.nesdis.noaa.gov/GOES19/ABI/CONUS/GEOCOLOR/1250x750.jpg"
   },
   "atmosphere": {
-    "name": "UBLC",
-    "station": "UBLC",
-    "lat": 39.886,
-    "lon": 46.354,
+    "name": "KEDN",
+    "station": "KEDN",
+    "lat": 31.299,
+    "lon": -85.9,
     "weather": "No coded weather",
-    "temperature": 1.0,
-    "dewpoint": -8.0,
-    "windSpeed": 6.0,
-    "windDirection": 160.0,
-    "visibility": "6+",
+    "temperature": 15.0,
+    "dewpoint": 11.5,
+    "windSpeed": 7.0,
+    "windDirection": 130.0,
+    "visibility": "10+",
     "flightCategory": "VFR",
-    "observationTime": "2026-12-22T10:30:00.000Z",
-    "observationTimestamp": "2026-12-22T10:30:00+00:00",
-    "raw": "METAR UBLC 221030Z 16006KT 9999 SCT100 01/M08 Q1023 NOSIG RMK QFE625/0833"
+    "observationTime": "2026-12-22T17:35:00.000Z",
+    "observationTimestamp": "2026-12-22T17:35:00+00:00",
+    "raw": "METAR KEDN 221735Z AUTO 13007KT 10SM SCT010 BKN048 OVC055 15/12 A3002 RMK AO1 T01500115"
   },
   "randomPlace": {
-    "name": "ENSO",
-    "station": "ENSO",
-    "lat": 59.792,
-    "lon": 5.341,
-    "weather": "-RA",
-    "temperature": 6.0,
-    "dewpoint": 4.0,
-    "windSpeed": 14.0,
-    "windDirection": 150.0,
-    "visibility": "6+",
+    "name": "KIND",
+    "station": "KIND",
+    "lat": 39.7252,
+    "lon": -86.2816,
+    "weather": "No coded weather",
+    "temperature": 14.4,
+    "dewpoint": 7.8,
+    "windSpeed": 15.0,
+    "windDirection": 190.0,
+    "visibility": "10+",
     "flightCategory": "MVFR",
-    "observationTime": "2026-12-22T10:20:00.000Z",
-    "observationTimestamp": "2026-12-22T10:20:00+00:00",
-    "raw": "METAR ENSO 221020Z 15014KT 9999 -RA BKN026 06/04 Q1003"
+    "observationTime": "2026-12-22T17:20:00.000Z",
+    "observationTimestamp": "2026-12-22T17:20:00+00:00",
+    "raw": "SPECI KIND 221720Z 19015KT 10SM BKN029 BKN045 14/08 A2986 RMK AO2 T01440078"
   },
   "globalPulse": {
     "population": {
-      "value": 8229873256,
-      "display": "8,229,873,256",
+      "value": 8229927829,
+      "display": "8,229,927,829",
       "source": "U.S. Census Bureau"
     },
     "co2": {
@@ -83,38 +83,38 @@
       "source": "Solar geometry (global area split)"
     },
     "cloudCover": {
-      "value": 64.8,
-      "display": "64.8%",
+      "value": 64.2,
+      "display": "64.2%",
       "source": "NOAA/NCEP GFS Total Cloud Cover (TCDC)",
-      "time": "2026-12-22T06:00:00Z"
+      "time": "2026-12-22T12:00:00Z"
     },
     "geomagnetic": {
-      "value": 1.0,
-      "display": "Kp 1.0",
+      "value": 0.3,
+      "display": "Kp 0.3",
       "source": "NOAA SWPC",
-      "time": "2026-12-22T06:00:00"
+      "time": "2026-12-22T12:00:00"
     }
   },
   "space": {
     "solarWind": {
-      "time": "2026-12-22T10:44:00Z",
-      "speed": 311.0
+      "time": "2026-12-22T17:40:00Z",
+      "speed": 310.0
     },
     "magneticField": {
-      "time": "2026-12-22T10:44:00Z",
+      "time": "2026-12-22T17:40:00Z",
       "bt": 2.0,
-      "bz": 1.0
+      "bz": -1.0
     },
     "kp": {
-      "time": "2026-12-22T06:00:00",
-      "kp": 1.0
+      "time": "2026-12-22T12:00:00",
+      "kp": 0.33
     },
     "aurora": {
-      "value": 15.0,
-      "display": "MAX 15.0%",
+      "value": 18.0,
+      "display": "MAX 18.0%",
       "source": "NOAA SWPC OVATION",
-      "observationTime": "2026-12-22T10:42:00Z",
-      "forecastTime": "2026-12-22T12:06:00Z"
+      "observationTime": "2026-12-22T17:37:00Z",
+      "forecastTime": "2026-12-22T19:00:00Z"
     },
     "flux10cm": {
       "time": "2026-12-21T20:00:00",
