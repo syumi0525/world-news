@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T16:51:27.476953+00:00",
+  "generatedAt": "2026-12-23T21:49:01.264527+00:00",
   "sources": {
     "weather": "AviationWeather.gov",
     "spaceWeather": "NOAA SWPC",
@@ -15,11 +15,11 @@
   },
   "mediaSignal1": {
     "source": "Wikimedia Commons",
-    "title": "File:A reflection of tree branches in Stream in Ogoni land.jpg",
-    "artist": "<a href=\"//commons.wikimedia.org/wiki/User:OnyekeEjike\" title=\"User:OnyekeEjike\">OnyekeEjike</a>",
+    "title": "File:Nastawnia CS Czestochowa Stradom.jpg",
+    "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Cody3223&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Cody3223 (page does not exist)\">Cody3223</a>",
     "license": "CC0",
     "rights": "CC0/Public Domain only; selected automatically for commercial-use safety.",
-    "page": "https://commons.wikimedia.org/wiki/File:A_reflection_of_tree_branches_in_Stream_in_Ogoni_land.jpg"
+    "page": "https://commons.wikimedia.org/wiki/File:Nastawnia_CS_Czestochowa_Stradom.jpg"
   },
   "mediaSignal2": {
     "source": "NOAA GOES",
@@ -27,41 +27,41 @@
     "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/CONUS/GEOCOLOR/1250x750.jpg"
   },
   "atmosphere": {
-    "name": "KFAM",
-    "station": "KFAM",
-    "lat": 37.7631,
-    "lon": -90.4292,
+    "name": "LEMO",
+    "station": "LEMO",
+    "lat": 37.175,
+    "lon": -5.616,
     "weather": "No coded weather",
-    "temperature": 12.8,
-    "dewpoint": 11.1,
-    "windSpeed": 13.0,
-    "windDirection": 190.0,
-    "visibility": "10+",
+    "temperature": 7.0,
+    "dewpoint": 4.0,
+    "windSpeed": 8.0,
+    "windDirection": 20.0,
+    "visibility": "6+",
     "flightCategory": "VFR",
-    "observationTime": "2026-12-23T15:56:00.000Z",
-    "observationTimestamp": "2026-12-23T15:56:00+00:00",
-    "raw": "METAR KFAM 231556Z AUTO 19013G22KT 10SM FEW013 BKN090 OVC100 13/11 A2945 RMK AO2 RAB41E55 SLP981 P0000 T01280111 $"
+    "observationTime": "2026-12-23T21:30:00.000Z",
+    "observationTimestamp": "2026-12-23T21:30:00+00:00",
+    "raw": "METAR LEMO 232130Z 02008KT CAVOK 07/04 Q1030 NOSIG"
   },
   "randomPlace": {
-    "name": "KJAN",
-    "station": "KJAN",
-    "lat": 32.3198,
-    "lon": -90.0778,
+    "name": "KFXE",
+    "station": "KFXE",
+    "lat": 26.199,
+    "lon": -80.1776,
     "weather": "No coded weather",
-    "temperature": 18.9,
-    "dewpoint": 16.7,
-    "windSpeed": 10.0,
-    "windDirection": 170.0,
+    "temperature": 27.2,
+    "dewpoint": 22.8,
+    "windSpeed": 12.0,
+    "windDirection": 150.0,
     "visibility": "10+",
     "flightCategory": "VFR",
-    "observationTime": "2026-12-23T15:54:00.000Z",
-    "observationTimestamp": "2026-12-23T15:54:00+00:00",
-    "raw": "METAR KJAN 231554Z 17010KT 10SM SCT075 SCT090 BKN110 19/17 A2960 RMK AO2 RAE1455 SLP018 P0000 T01890167"
+    "observationTime": "2026-12-23T20:53:00.000Z",
+    "observationTimestamp": "2026-12-23T20:53:00+00:00",
+    "raw": "METAR KFXE 232053Z 15012G19KT 10SM SCT021 SCT034 27/23 A2987 RMK AO2 SLP117 T02720228 56014 $"
   },
   "globalPulse": {
     "population": {
-      "value": 8230109919,
-      "display": "8,230,109,919",
+      "value": 8230148984,
+      "display": "8,230,148,984",
       "source": "U.S. Census Bureau"
     },
     "co2": {
@@ -89,36 +89,36 @@
       "time": "2026-12-23T12:00:00Z"
     },
     "geomagnetic": {
-      "value": 3.3,
-      "display": "Kp 3.3",
+      "value": 3.7,
+      "display": "Kp 3.7",
       "source": "NOAA SWPC",
-      "time": "2026-12-23T12:00:00"
+      "time": "2026-12-23T18:00:00"
     }
   },
   "space": {
     "solarWind": {
-      "time": "2026-12-23T16:47:00Z",
-      "speed": 407.0
+      "time": "2026-12-23T21:45:00Z",
+      "speed": 519.0
     },
     "magneticField": {
-      "time": "2026-12-23T16:47:00Z",
-      "bt": 13.0,
-      "bz": 2.0
+      "time": "2026-12-23T21:45:00Z",
+      "bt": 14.0,
+      "bz": 3.0
     },
     "kp": {
-      "time": "2026-12-23T12:00:00",
-      "kp": 3.33
+      "time": "2026-12-23T18:00:00",
+      "kp": 3.67
     },
     "aurora": {
-      "value": 62.0,
-      "display": "MAX 62.0%",
+      "value": 18.0,
+      "display": "MAX 18.0%",
       "source": "NOAA SWPC OVATION",
-      "observationTime": "2026-12-23T16:42:00Z",
-      "forecastTime": "2026-12-23T17:46:00Z"
+      "observationTime": "2026-12-23T21:42:00Z",
+      "forecastTime": "2026-12-23T22:32:00Z"
     },
     "flux10cm": {
-      "time": "2026-12-22T20:00:00",
-      "flux": 87.0
+      "time": "2026-12-23T20:00:00",
+      "flux": 88.0
     }
   }
 }
