@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T21:01:19.245252+00:00",
+  "generatedAt": "2026-12-25T01:15:12.602735+00:00",
   "sources": {
     "weather": "AviationWeather.gov",
     "spaceWeather": "NOAA SWPC",
@@ -15,53 +15,53 @@
   },
   "mediaSignal1": {
     "source": "Wikimedia Commons",
-    "title": "File:Acesso principal ao edifício JMM 02.jpg",
-    "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Rqltst&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Rqltst (page does not exist)\">Rqltst</a>",
+    "title": "File:Cloudpeak.jpg",
+    "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Akashpandey91\" title=\"User:Akashpandey91\">Akashpandey91</a>",
     "license": "CC0",
     "rights": "CC0/Public Domain only; selected automatically for commercial-use safety.",
-    "page": "https://commons.wikimedia.org/wiki/File:Acesso_principal_ao_edif%C3%ADcio_JMM_02.jpg"
+    "page": "https://commons.wikimedia.org/wiki/File:Cloudpeak.jpg"
   },
   "mediaSignal2": {
     "source": "NOAA GOES",
-    "name": "NOAA GOES-19 CONUS",
-    "url": "https://cdn.star.nesdis.noaa.gov/GOES19/ABI/CONUS/GEOCOLOR/1250x750.jpg"
+    "name": "NOAA GOES-18 CONUS",
+    "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/CONUS/GEOCOLOR/1250x750.jpg"
   },
   "atmosphere": {
-    "name": "K4R5",
-    "station": "K4R5",
-    "lat": 46.7887,
-    "lon": -90.7559,
-    "weather": "-SN",
-    "temperature": -7.5,
-    "dewpoint": -9.4,
-    "windSpeed": 12.0,
-    "windDirection": 260.0,
-    "visibility": "0.5",
-    "flightCategory": "LIFR",
-    "observationTime": "2026-12-24T20:55:00.000Z",
-    "observationTimestamp": "2026-12-24T20:55:00+00:00",
-    "raw": "METAR K4R5 242055Z AUTO 26012G21KT 1/2SM -SN OVC006 M07/M09 A2930 RMK AO2 T10751094"
-  },
-  "randomPlace": {
-    "name": "KGUY",
-    "station": "KGUY",
-    "lat": 36.6819,
-    "lon": -101.5052,
-    "weather": "No coded weather",
-    "temperature": -0.6,
-    "dewpoint": -10.6,
-    "windSpeed": 12.0,
-    "windDirection": 240.0,
+    "name": "KELM",
+    "station": "KELM",
+    "lat": 42.1601,
+    "lon": -76.89,
+    "weather": "-RA",
+    "temperature": 5.6,
+    "dewpoint": 3.3,
+    "windSpeed": 4.0,
+    "windDirection": 230.0,
     "visibility": "10+",
     "flightCategory": "VFR",
-    "observationTime": "2026-12-24T20:53:00.000Z",
-    "observationTimestamp": "2026-12-24T20:53:00+00:00",
-    "raw": "METAR KGUY 242053Z AUTO 24012KT 10SM CLR M01/M11 A3004 RMK AO2 SLP193 T10061106 56018 FZRANO"
+    "observationTime": "2026-12-25T01:07:00.000Z",
+    "observationTimestamp": "2026-12-25T01:07:00+00:00",
+    "raw": "SPECI KELM 250107Z 23004KT 10SM -RA SCT021 OVC048 06/03 A2967 RMK AO2 P0000 T00560033 $"
+  },
+  "randomPlace": {
+    "name": "CYYU",
+    "station": "CYYU",
+    "lat": 49.416,
+    "lon": -82.47,
+    "weather": "-SN",
+    "temperature": -2.0,
+    "dewpoint": -8.0,
+    "windSpeed": 16.0,
+    "windDirection": 220.0,
+    "visibility": "15",
+    "flightCategory": "VFR",
+    "observationTime": "2026-12-25T01:00:00.000Z",
+    "observationTimestamp": "2026-12-25T01:00:00+00:00",
+    "raw": "METAR CYYU 250100Z 22016G24KT 15SM -SN FEW031 SCT037 BKN042 OVC047 M02/M08 A2912 RMK SC2SC2SC2SC2 SLP871"
   },
   "globalPulse": {
     "population": {
-      "value": 8230331754,
-      "display": "8,230,331,754",
+      "value": 8230365069,
+      "display": "8,230,365,069",
       "source": "U.S. Census Bureau"
     },
     "co2": {
@@ -89,32 +89,32 @@
       "time": "2026-12-24T12:00:00Z"
     },
     "geomagnetic": {
-      "value": 5.3,
-      "display": "Kp 5.3",
+      "value": 3.7,
+      "display": "Kp 3.7",
       "source": "NOAA SWPC",
-      "time": "2026-12-24T15:00:00"
+      "time": "2026-12-24T21:00:00"
     }
   },
   "space": {
     "solarWind": {
-      "time": "2026-12-24T20:56:00Z",
-      "speed": 637.0
+      "time": "2026-12-25T01:11:00Z",
+      "speed": 643.0
     },
     "magneticField": {
-      "time": "2026-12-24T20:56:00Z",
-      "bt": 5.0,
-      "bz": 3.0
+      "time": "2026-12-25T01:09:00Z",
+      "bt": 6.0,
+      "bz": 1.0
     },
     "kp": {
-      "time": "2026-12-24T15:00:00",
-      "kp": 5.33
+      "time": "2026-12-24T21:00:00",
+      "kp": 3.67
     },
     "aurora": {
-      "value": 25.0,
-      "display": "MAX 25.0%",
+      "value": 26.0,
+      "display": "MAX 26.0%",
       "source": "NOAA SWPC OVATION",
-      "observationTime": "2026-12-24T20:52:00Z",
-      "forecastTime": "2026-12-24T21:34:00Z"
+      "observationTime": "2026-12-25T01:07:00Z",
+      "forecastTime": "2026-12-25T01:49:00Z"
     },
     "flux10cm": {
       "time": "2026-12-24T20:00:00",
