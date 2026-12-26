@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T06:36:13.586199+00:00",
+  "generatedAt": "2026-12-26T13:41:31.900474+00:00",
   "sources": {
     "weather": "AviationWeather.gov",
     "spaceWeather": "NOAA SWPC",
@@ -15,11 +15,11 @@
   },
   "mediaSignal1": {
     "source": "Wikimedia Commons",
-    "title": "File:La vie sur la côte de Morondava 17.jpg",
-    "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Lalinah\" title=\"User:Lalinah\">Lalinah</a>",
+    "title": "File:Alan S. deVries Center, Stony Brook University, December 2026.jpg",
+    "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:AmsterWikis&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:AmsterWikis (page does not exist)\">AmsterWikis</a>",
     "license": "CC0",
     "rights": "CC0/Public Domain only; selected automatically for commercial-use safety.",
-    "page": "https://commons.wikimedia.org/wiki/File:La_vie_sur_la_c%C3%B4te_de_Morondava_17.jpg"
+    "page": "https://commons.wikimedia.org/wiki/File:Alan_S._deVries_Center%2C_Stony_Brook_University%2C_December_2026.jpg"
   },
   "mediaSignal2": {
     "source": "NOAA GOES",
@@ -27,41 +27,41 @@
     "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/CONUS/GEOCOLOR/1250x750.jpg"
   },
   "atmosphere": {
-    "name": "WMKA",
-    "station": "WMKA",
-    "lat": 6.19,
-    "lon": 100.398,
-    "weather": "-SHRA",
-    "temperature": 28.0,
-    "dewpoint": 25.0,
-    "windSpeed": 5.0,
-    "windDirection": 0.0,
-    "visibility": "6+",
-    "flightCategory": "VFR",
-    "observationTime": "2026-12-26T06:00:00.000Z",
-    "observationTimestamp": "2026-12-26T06:00:00+00:00",
-    "raw": "METAR WMKA 260600Z VRB05KT 9999 -SHRA FEW017CB SCT018 28/25 Q1011"
-  },
-  "randomPlace": {
-    "name": "SKCC",
-    "station": "SKCC",
-    "lat": 7.93,
-    "lon": -72.509,
+    "name": "EHKD",
+    "station": "EHKD",
+    "lat": 52.927,
+    "lon": 4.781,
     "weather": "No coded weather",
-    "temperature": 23.0,
-    "dewpoint": 23.0,
-    "windSpeed": 4.0,
-    "windDirection": 360.0,
+    "temperature": 10.0,
+    "dewpoint": 9.0,
+    "windSpeed": 23.0,
+    "windDirection": 210.0,
     "visibility": "6+",
     "flightCategory": "MVFR",
-    "observationTime": "2026-12-26T06:00:00.000Z",
-    "observationTimestamp": "2026-12-26T06:00:00+00:00",
-    "raw": "METAR SKCC 260600Z AUTO 36004KT 320V030 9999 R21/P2000N FEW001/// SCT003/// BKN017/// 23/23 Q1014"
+    "observationTime": "2026-12-26T13:25:00.000Z",
+    "observationTimestamp": "2026-12-26T13:25:00+00:00",
+    "raw": "METAR EHKD 261325Z AUTO 21023KT 9999 FEW010 OVC019 10/09 Q1019 WHT"
+  },
+  "randomPlace": {
+    "name": "KPRS",
+    "station": "KPRS",
+    "lat": 29.6346,
+    "lon": -104.3585,
+    "weather": "No coded weather",
+    "temperature": 0.7,
+    "dewpoint": -14.4,
+    "windSpeed": 6.0,
+    "windDirection": 350.0,
+    "visibility": "10+",
+    "flightCategory": "VFR",
+    "observationTime": "2026-12-26T13:15:00.000Z",
+    "observationTimestamp": "2026-12-26T13:15:00+00:00",
+    "raw": "METAR KPRS 261315Z AUTO 35006KT 10SM CLR 01/M14 A3025 RMK AO2 T00071144"
   },
   "globalPulse": {
     "population": {
-      "value": 8230596247,
-      "display": "8,230,596,247",
+      "value": 8230652078,
+      "display": "8,230,652,078",
       "source": "U.S. Census Bureau"
     },
     "co2": {
@@ -83,38 +83,38 @@
       "source": "Solar geometry (global area split)"
     },
     "cloudCover": {
-      "value": 63.5,
-      "display": "63.5%",
+      "value": 64.0,
+      "display": "64.0%",
       "source": "NOAA/NCEP GFS Total Cloud Cover (TCDC)",
-      "time": "2026-12-26T00:00:00Z"
+      "time": "2026-12-26T06:00:00Z"
     },
     "geomagnetic": {
       "value": 1.0,
       "display": "Kp 1.0",
       "source": "NOAA SWPC",
-      "time": "2026-12-26T03:00:00"
+      "time": "2026-12-26T09:00:00"
     }
   },
   "space": {
     "solarWind": {
-      "time": "2026-12-26T06:30:00Z",
-      "speed": 461.0
+      "time": "2026-12-26T13:37:00Z",
+      "speed": 432.0
     },
     "magneticField": {
-      "time": "2026-12-26T06:32:00Z",
-      "bt": 3.0,
-      "bz": 1.0
+      "time": "2026-12-26T13:37:00Z",
+      "bt": 4.0,
+      "bz": -3.0
     },
     "kp": {
-      "time": "2026-12-26T03:00:00",
+      "time": "2026-12-26T09:00:00",
       "kp": 1.0
     },
     "aurora": {
-      "value": 24.0,
-      "display": "MAX 24.0%",
+      "value": 29.0,
+      "display": "MAX 29.0%",
       "source": "NOAA SWPC OVATION",
-      "observationTime": "2026-12-26T06:27:00Z",
-      "forecastTime": "2026-12-26T07:23:00Z"
+      "observationTime": "2026-12-26T13:32:00Z",
+      "forecastTime": "2026-12-26T14:32:00Z"
     },
     "flux10cm": {
       "time": "2026-12-25T20:00:00",
