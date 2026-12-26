@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T13:41:31.900474+00:00",
+  "generatedAt": "2026-12-26T18:27:42.025765+00:00",
   "sources": {
     "weather": "AviationWeather.gov",
     "spaceWeather": "NOAA SWPC",
@@ -15,11 +15,11 @@
   },
   "mediaSignal1": {
     "source": "Wikimedia Commons",
-    "title": "File:Alan S. deVries Center, Stony Brook University, December 2026.jpg",
-    "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:AmsterWikis&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:AmsterWikis (page does not exist)\">AmsterWikis</a>",
-    "license": "CC0",
+    "title": "File:Belem - Consulate Office Building - 1972 - DPLA - ba46ac61d1eb0ff7e68ac9df87e3dd69.jpg",
+    "artist": "Department of State. Office of the Undersecretary for Management. Bureau of Overseas Buildings Operations. (2001)",
+    "license": "Public domain",
     "rights": "CC0/Public Domain only; selected automatically for commercial-use safety.",
-    "page": "https://commons.wikimedia.org/wiki/File:Alan_S._deVries_Center%2C_Stony_Brook_University%2C_December_2026.jpg"
+    "page": "https://commons.wikimedia.org/wiki/File:Belem_-_Consulate_Office_Building_-_1972_-_DPLA_-_ba46ac61d1eb0ff7e68ac9df87e3dd69.jpg"
   },
   "mediaSignal2": {
     "source": "NOAA GOES",
@@ -27,41 +27,41 @@
     "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/CONUS/GEOCOLOR/1250x750.jpg"
   },
   "atmosphere": {
-    "name": "EHKD",
-    "station": "EHKD",
-    "lat": 52.927,
-    "lon": 4.781,
+    "name": "MYNN",
+    "station": "MYNN",
+    "lat": 25.04,
+    "lon": -77.467,
     "weather": "No coded weather",
-    "temperature": 10.0,
-    "dewpoint": 9.0,
-    "windSpeed": 23.0,
-    "windDirection": 210.0,
+    "temperature": 25.0,
+    "dewpoint": 17.0,
+    "windSpeed": 17.0,
+    "windDirection": 60.0,
     "visibility": "6+",
-    "flightCategory": "MVFR",
-    "observationTime": "2026-12-26T13:25:00.000Z",
-    "observationTimestamp": "2026-12-26T13:25:00+00:00",
-    "raw": "METAR EHKD 261325Z AUTO 21023KT 9999 FEW010 OVC019 10/09 Q1019 WHT"
+    "flightCategory": "VFR",
+    "observationTime": "2026-12-26T18:00:00.000Z",
+    "observationTimestamp": "2026-12-26T18:00:00+00:00",
+    "raw": "METAR MYNN 261800Z 06017KT 9999 FEW022 BKN080 25/17 A3022"
   },
   "randomPlace": {
-    "name": "KPRS",
-    "station": "KPRS",
-    "lat": 29.6346,
-    "lon": -104.3585,
+    "name": "DAON",
+    "station": "DAON",
+    "lat": 35.013,
+    "lon": -1.457,
     "weather": "No coded weather",
-    "temperature": 0.7,
-    "dewpoint": -14.4,
-    "windSpeed": 6.0,
-    "windDirection": 350.0,
-    "visibility": "10+",
+    "temperature": 13.0,
+    "dewpoint": 3.0,
+    "windSpeed": 1.0,
+    "windDirection": 0.0,
+    "visibility": "6+",
     "flightCategory": "VFR",
-    "observationTime": "2026-12-26T13:15:00.000Z",
-    "observationTimestamp": "2026-12-26T13:15:00+00:00",
-    "raw": "METAR KPRS 261315Z AUTO 35006KT 10SM CLR 01/M14 A3025 RMK AO2 T00071144"
+    "observationTime": "2026-12-26T18:00:00.000Z",
+    "observationTimestamp": "2026-12-26T18:00:00+00:00",
+    "raw": "METAR DAON 261800Z VRB01KT CAVOK 13/03 Q1029"
   },
   "globalPulse": {
     "population": {
-      "value": 8230652078,
-      "display": "8,230,652,078",
+      "value": 8230689666,
+      "display": "8,230,689,666",
       "source": "U.S. Census Bureau"
     },
     "co2": {
@@ -83,38 +83,38 @@
       "source": "Solar geometry (global area split)"
     },
     "cloudCover": {
-      "value": 64.0,
-      "display": "64.0%",
+      "value": 64.7,
+      "display": "64.7%",
       "source": "NOAA/NCEP GFS Total Cloud Cover (TCDC)",
-      "time": "2026-12-26T06:00:00Z"
+      "time": "2026-12-26T12:00:00Z"
     },
     "geomagnetic": {
-      "value": 1.0,
-      "display": "Kp 1.0",
+      "value": 1.3,
+      "display": "Kp 1.3",
       "source": "NOAA SWPC",
-      "time": "2026-12-26T09:00:00"
+      "time": "2026-12-26T15:00:00"
     }
   },
   "space": {
     "solarWind": {
-      "time": "2026-12-26T13:37:00Z",
-      "speed": 432.0
+      "time": "2026-12-26T18:24:00Z",
+      "speed": 412.0
     },
     "magneticField": {
-      "time": "2026-12-26T13:37:00Z",
-      "bt": 4.0,
-      "bz": -3.0
+      "time": "2026-12-26T18:24:00Z",
+      "bt": 5.0,
+      "bz": -4.0
     },
     "kp": {
-      "time": "2026-12-26T09:00:00",
-      "kp": 1.0
+      "time": "2026-12-26T15:00:00",
+      "kp": 1.33
     },
     "aurora": {
-      "value": 29.0,
-      "display": "MAX 29.0%",
+      "value": 28.0,
+      "display": "MAX 28.0%",
       "source": "NOAA SWPC OVATION",
-      "observationTime": "2026-12-26T13:32:00Z",
-      "forecastTime": "2026-12-26T14:32:00Z"
+      "observationTime": "2026-12-26T18:23:00Z",
+      "forecastTime": "2026-12-26T19:25:00Z"
     },
     "flux10cm": {
       "time": "2026-12-25T20:00:00",
