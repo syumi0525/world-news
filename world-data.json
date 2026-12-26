@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T15:15:22.554430+00:00",
+  "generatedAt": "2026-12-26T00:33:13.310520+00:00",
   "sources": {
     "weather": "AviationWeather.gov",
     "spaceWeather": "NOAA SWPC",
@@ -15,11 +15,11 @@
   },
   "mediaSignal1": {
     "source": "Wikimedia Commons",
-    "title": "File:1907 Hold on! Half time! A.jpg",
+    "title": "File:I will meet you at the depot A.jpg",
     "artist": "Unknown author<span style=\"display: none;\">Unknown author</span>",
     "license": "Public domain",
     "rights": "CC0/Public Domain only; selected automatically for commercial-use safety.",
-    "page": "https://commons.wikimedia.org/wiki/File:1907_Hold_on%21_Half_time%21_A.jpg"
+    "page": "https://commons.wikimedia.org/wiki/File:I_will_meet_you_at_the_depot_A.jpg"
   },
   "mediaSignal2": {
     "source": "NOAA GOES",
@@ -27,41 +27,41 @@
     "url": "https://cdn.star.nesdis.noaa.gov/GOES19/ABI/CONUS/GEOCOLOR/1250x750.jpg"
   },
   "atmosphere": {
-    "name": "EFET",
-    "station": "EFET",
-    "lat": 68.363,
-    "lon": 23.424,
-    "weather": "-SN",
-    "temperature": -1.0,
-    "dewpoint": -2.0,
-    "windSpeed": 9.0,
-    "windDirection": 170.0,
+    "name": "EHVK",
+    "station": "EHVK",
+    "lat": 51.658,
+    "lon": 5.707,
+    "weather": "No coded weather",
+    "temperature": 11.0,
+    "dewpoint": 10.0,
+    "windSpeed": 8.0,
+    "windDirection": 210.0,
     "visibility": "6+",
-    "flightCategory": "IFR",
-    "observationTime": "2026-12-25T14:50:00.000Z",
-    "observationTimestamp": "2026-12-25T14:50:00+00:00",
-    "raw": "METAR EFET 251450Z AUTO 17009KT 9999 -SN OVC007 M01/M02 Q1007"
+    "flightCategory": "MVFR",
+    "observationTime": "2026-12-26T00:25:00.000Z",
+    "observationTimestamp": "2026-12-26T00:25:00+00:00",
+    "raw": "METAR EHVK 260025Z AUTO 21008KT 180V240 9999 SCT012 OVC014 11/10 Q1029 GRN"
   },
   "randomPlace": {
-    "name": "LGSR",
-    "station": "LGSR",
-    "lat": 36.399,
-    "lon": 25.479,
-    "weather": "No coded weather",
-    "temperature": 15.0,
-    "dewpoint": 11.0,
-    "windSpeed": 2.0,
-    "windDirection": 0.0,
+    "name": "RJFS",
+    "station": "RJFS",
+    "lat": 33.15,
+    "lon": 130.302,
+    "weather": "-SHSN",
+    "temperature": 3.0,
+    "dewpoint": -2.0,
+    "windSpeed": 11.0,
+    "windDirection": 310.0,
     "visibility": "6+",
     "flightCategory": "VFR",
-    "observationTime": "2026-12-25T14:50:00.000Z",
-    "observationTimestamp": "2026-12-25T14:50:00+00:00",
-    "raw": "METAR LGSR 251450Z VRB02KT 9999 SCT020 15/11 Q1012"
+    "observationTime": "2026-12-26T00:00:00.000Z",
+    "observationTimestamp": "2026-12-26T00:00:00+00:00",
+    "raw": "METAR RJFS 260000Z 31011KT 9999 -SHSN FEW010 SCT020 BKN035 03/M02 Q1022"
   },
   "globalPulse": {
     "population": {
-      "value": 8230475353,
-      "display": "8,230,475,353",
+      "value": 8230548587,
+      "display": "8,230,548,587",
       "source": "U.S. Census Bureau"
     },
     "co2": {
@@ -83,42 +83,42 @@
       "source": "Solar geometry (global area split)"
     },
     "cloudCover": {
-      "value": 63.4,
-      "display": "63.4%",
+      "value": 64.3,
+      "display": "64.3%",
       "source": "NOAA/NCEP GFS Total Cloud Cover (TCDC)",
-      "time": "2026-12-25T06:00:00Z"
+      "time": "2026-12-25T12:00:00Z"
     },
     "geomagnetic": {
       "value": 3.0,
       "display": "Kp 3.0",
       "source": "NOAA SWPC",
-      "time": "2026-12-25T12:00:00"
+      "time": "2026-12-25T21:00:00"
     }
   },
   "space": {
     "solarWind": {
-      "time": "2026-12-25T15:10:00Z",
-      "speed": 582.0
+      "time": "2026-12-26T00:26:00Z",
+      "speed": 543.0
     },
     "magneticField": {
-      "time": "2026-12-25T15:10:00Z",
-      "bt": 4.0,
-      "bz": 0.0
+      "time": "2026-12-26T00:29:00Z",
+      "bt": 3.0,
+      "bz": 2.0
     },
     "kp": {
-      "time": "2026-12-25T12:00:00",
+      "time": "2026-12-25T21:00:00",
       "kp": 3.0
     },
     "aurora": {
-      "value": 31.0,
-      "display": "MAX 31.0%",
+      "value": 23.0,
+      "display": "MAX 23.0%",
       "source": "NOAA SWPC OVATION",
-      "observationTime": "2026-12-25T15:08:00Z",
-      "forecastTime": "2026-12-25T15:52:00Z"
+      "observationTime": "2026-12-26T00:27:00Z",
+      "forecastTime": "2026-12-26T01:15:00Z"
     },
     "flux10cm": {
-      "time": "2026-12-24T20:00:00",
-      "flux": 92.0
+      "time": "2026-12-25T20:00:00",
+      "flux": 96.0
     }
   }
 }
