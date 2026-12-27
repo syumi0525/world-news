@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T01:40:45.855736+00:00",
+  "generatedAt": "2026-12-27T07:50:05.521451+00:00",
   "sources": {
     "weather": "AviationWeather.gov",
     "spaceWeather": "NOAA SWPC",
@@ -15,53 +15,53 @@
   },
   "mediaSignal1": {
     "source": "Wikimedia Commons",
-    "title": "File:P16736coll5 792 large.jpg",
-    "artist": "California Sales Co. Publishing",
+    "title": "File:I will meet you at the depot A.jpg",
+    "artist": "Unknown author<span style=\"display: none;\">Unknown author</span>",
     "license": "Public domain",
     "rights": "CC0/Public Domain only; selected automatically for commercial-use safety.",
-    "page": "https://commons.wikimedia.org/wiki/File:P16736coll5_792_large.jpg"
+    "page": "https://commons.wikimedia.org/wiki/File:I_will_meet_you_at_the_depot_A.jpg"
   },
   "mediaSignal2": {
     "source": "NOAA GOES",
-    "name": "NOAA GOES-19 CONUS",
-    "url": "https://cdn.star.nesdis.noaa.gov/GOES19/ABI/CONUS/GEOCOLOR/1250x750.jpg"
+    "name": "NOAA GOES-18 CONUS",
+    "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/CONUS/GEOCOLOR/1250x750.jpg"
   },
   "atmosphere": {
-    "name": "CYQF",
-    "station": "CYQF",
-    "lat": 52.179,
-    "lon": -113.903,
+    "name": "OERK",
+    "station": "OERK",
+    "lat": 24.945,
+    "lon": 46.702,
     "weather": "No coded weather",
-    "temperature": -3.0,
-    "dewpoint": -7.0,
-    "windSpeed": 13.0,
-    "windDirection": 170.0,
-    "visibility": "9",
+    "temperature": 18.0,
+    "dewpoint": -9.0,
+    "windSpeed": 7.0,
+    "windDirection": 160.0,
+    "visibility": "6+",
     "flightCategory": "VFR",
-    "observationTime": "2026-12-27T01:00:00.000Z",
-    "observationTimestamp": "2026-12-27T01:00:00+00:00",
-    "raw": "METAR CYQF 270100Z AUTO 17013KT 9SM BKN110 OVC150 M03/M07 A2958 RMK SLP074"
+    "observationTime": "2026-12-27T07:00:00.000Z",
+    "observationTimestamp": "2026-12-27T07:00:00+00:00",
+    "raw": "METAR OERK 270700Z 16007KT CAVOK 18/M09 Q1023 NOSIG"
   },
   "randomPlace": {
-    "name": "LPMR",
-    "station": "LPMR",
-    "lat": 39.831,
-    "lon": -8.887,
-    "weather": "FG",
-    "temperature": 7.0,
-    "dewpoint": 6.0,
-    "windSpeed": 1.0,
-    "windDirection": 0.0,
-    "visibility": "0.5",
-    "flightCategory": "LIFR",
-    "observationTime": "2026-12-27T01:00:00.000Z",
-    "observationTimestamp": "2026-12-27T01:00:00+00:00",
-    "raw": "METAR LPMR 270100Z VRB01KT 0800 FG SCT005 07/06 Q1034"
+    "name": "KSMO",
+    "station": "KSMO",
+    "lat": 34.021,
+    "lon": -118.4471,
+    "weather": "No coded weather",
+    "temperature": 11.1,
+    "dewpoint": 7.2,
+    "windSpeed": 3.0,
+    "windDirection": 360.0,
+    "visibility": "10+",
+    "flightCategory": "VFR",
+    "observationTime": "2026-12-27T06:51:00.000Z",
+    "observationTimestamp": "2026-12-27T06:51:00+00:00",
+    "raw": "METAR KSMO 270651Z AUTO 36003KT 10SM CLR 11/07 A3024 RMK AO2 SLP238 T01110072"
   },
   "globalPulse": {
     "population": {
-      "value": 8230746497,
-      "display": "8,230,746,497",
+      "value": 8230794966,
+      "display": "8,230,794,966",
       "source": "U.S. Census Bureau"
     },
     "co2": {
@@ -83,38 +83,38 @@
       "source": "Solar geometry (global area split)"
     },
     "cloudCover": {
-      "value": 64.7,
-      "display": "64.7%",
+      "value": 64.3,
+      "display": "64.3%",
       "source": "NOAA/NCEP GFS Total Cloud Cover (TCDC)",
-      "time": "2026-12-26T12:00:00Z"
+      "time": "2026-12-27T00:00:00Z"
     },
     "geomagnetic": {
-      "value": 1.7,
-      "display": "Kp 1.7",
+      "value": 1.3,
+      "display": "Kp 1.3",
       "source": "NOAA SWPC",
-      "time": "2026-12-26T21:00:00"
+      "time": "2026-12-27T03:00:00"
     }
   },
   "space": {
     "solarWind": {
-      "time": "2026-12-27T01:36:00Z",
-      "speed": 399.0
+      "time": "2026-12-27T07:44:00Z",
+      "speed": 400.0
     },
     "magneticField": {
-      "time": "2026-12-27T01:36:00Z",
-      "bt": 5.0,
-      "bz": 3.0
+      "time": "2026-12-27T07:44:00Z",
+      "bt": 6.0,
+      "bz": 1.0
     },
     "kp": {
-      "time": "2026-12-26T21:00:00",
-      "kp": 1.67
+      "time": "2026-12-27T03:00:00",
+      "kp": 1.33
     },
     "aurora": {
-      "value": 15.0,
-      "display": "MAX 15.0%",
+      "value": 27.0,
+      "display": "MAX 27.0%",
       "source": "NOAA SWPC OVATION",
-      "observationTime": "2026-12-27T01:32:00Z",
-      "forecastTime": "2026-12-27T02:37:00Z"
+      "observationTime": "2026-12-27T07:42:00Z",
+      "forecastTime": "2026-12-27T08:46:00Z"
     },
     "flux10cm": {
       "time": "2026-12-26T20:00:00",
