@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T19:25:59.748322+00:00",
+  "generatedAt": "2026-12-27T23:06:21.617654+00:00",
   "sources": {
     "weather": "AviationWeather.gov",
     "spaceWeather": "NOAA SWPC",
@@ -15,11 +15,11 @@
   },
   "mediaSignal1": {
     "source": "Wikimedia Commons",
-    "title": "File:Doubtful Sound - Patea - DoubtfulSound9081.jpg",
-    "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/199350666@N08\">lumoplank</a>",
+    "title": "File:500px photo (168208635).jpeg",
+    "artist": "<div class=\"fn value\">\n<a rel=\"nofollow\" class=\"external text\" href=\"https://500px.com/Fanni666\">Gyori Fanni</a></div>",
     "license": "CC0",
     "rights": "CC0/Public Domain only; selected automatically for commercial-use safety.",
-    "page": "https://commons.wikimedia.org/wiki/File:Doubtful_Sound_-_Patea_-_DoubtfulSound9081.jpg"
+    "page": "https://commons.wikimedia.org/wiki/File:500px_photo_%28168208635%29.jpeg"
   },
   "mediaSignal2": {
     "source": "NOAA GOES",
@@ -27,41 +27,41 @@
     "url": "https://cdn.star.nesdis.noaa.gov/GOES19/ABI/CONUS/GEOCOLOR/1250x750.jpg"
   },
   "atmosphere": {
-    "name": "MMPR",
-    "station": "MMPR",
-    "lat": 20.68,
-    "lon": -105.25,
+    "name": "K12N",
+    "station": "K12N",
+    "lat": 41.0093,
+    "lon": -74.7363,
     "weather": "No coded weather",
-    "temperature": 31.0,
-    "dewpoint": 15.0,
-    "windSpeed": 4.0,
-    "windDirection": 230.0,
-    "visibility": "15",
-    "flightCategory": "VFR",
-    "observationTime": "2026-12-27T18:41:00.000Z",
-    "observationTimestamp": "2026-12-27T18:41:00+00:00",
-    "raw": "METAR MMPR 271841Z 23004KT 15SM SKC 31/15 A2987"
+    "temperature": 3.9,
+    "dewpoint": -2.2,
+    "windSpeed": 0.0,
+    "windDirection": 0.0,
+    "visibility": "N/A",
+    "flightCategory": "null",
+    "observationTime": "2026-12-27T22:54:00.000Z",
+    "observationTimestamp": "2026-12-27T22:54:00+00:00",
+    "raw": "METAR K12N 272254Z AUTO 00000KT 04/M02 A3027 RMK AO1 SLP261 T00391022"
   },
   "randomPlace": {
-    "name": "KGIF",
-    "station": "KGIF",
-    "lat": 28.0614,
-    "lon": -81.7568,
+    "name": "KNOZ",
+    "station": "KNOZ",
+    "lat": 32.55,
+    "lon": -114.512,
     "weather": "No coded weather",
-    "temperature": 22.8,
-    "dewpoint": 15.6,
-    "windSpeed": 6.0,
-    "windDirection": 210.0,
+    "temperature": 19.4,
+    "dewpoint": -7.8,
+    "windSpeed": 14.0,
+    "windDirection": 330.0,
     "visibility": "10+",
     "flightCategory": "VFR",
-    "observationTime": "2026-12-27T18:53:00.000Z",
-    "observationTimestamp": "2026-12-27T18:53:00+00:00",
-    "raw": "METAR KGIF 271853Z AUTO 21006KT 10SM FEW044 BKN080 OVC090 23/16 A3002 RMK AO1 SLP162 T02280156"
+    "observationTime": "2026-12-27T22:59:00.000Z",
+    "observationTimestamp": "2026-12-27T22:59:00+00:00",
+    "raw": "METAR KNOZ 272259Z AUTO 33014KT 10SM CLR 19/M08 A3013 RMK AO2 SLP155 T01941078 $"
   },
   "globalPulse": {
     "population": {
-      "value": 8230886255,
-      "display": "8,230,886,255",
+      "value": 8230915275,
+      "display": "8,230,915,275",
       "source": "U.S. Census Bureau"
     },
     "co2": {
@@ -89,36 +89,36 @@
       "time": "2026-12-27T12:00:00Z"
     },
     "geomagnetic": {
-      "value": 1.0,
-      "display": "Kp 1.0",
+      "value": 2.0,
+      "display": "Kp 2.0",
       "source": "NOAA SWPC",
-      "time": "2026-12-27T15:00:00"
+      "time": "2026-12-27T18:00:00"
     }
   },
   "space": {
     "solarWind": {
-      "time": "2026-12-27T19:20:00Z",
-      "speed": 407.0
+      "time": "2026-12-27T23:02:00Z",
+      "speed": 418.0
     },
     "magneticField": {
-      "time": "2026-12-27T19:20:00Z",
-      "bt": 4.0,
-      "bz": 2.0
+      "time": "2026-12-27T23:02:00Z",
+      "bt": 5.0,
+      "bz": -1.0
     },
     "kp": {
-      "time": "2026-12-27T15:00:00",
-      "kp": 1.0
+      "time": "2026-12-27T18:00:00",
+      "kp": 2.0
     },
     "aurora": {
-      "value": 23.0,
-      "display": "MAX 23.0%",
+      "value": 26.0,
+      "display": "MAX 26.0%",
       "source": "NOAA SWPC OVATION",
-      "observationTime": "2026-12-27T19:17:00Z",
-      "forecastTime": "2026-12-27T20:21:00Z"
+      "observationTime": "2026-12-27T22:57:00Z",
+      "forecastTime": "2026-12-28T00:01:00Z"
     },
     "flux10cm": {
-      "time": "2026-12-26T20:00:00",
-      "flux": 92.0
+      "time": "2026-12-27T20:00:00",
+      "flux": 103.0
     }
   }
 }
