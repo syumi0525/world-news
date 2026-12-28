@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T02:48:23.707262+00:00",
+  "generatedAt": "2026-12-28T21:00:30.865510+00:00",
   "sources": {
     "weather": "AviationWeather.gov",
     "spaceWeather": "NOAA SWPC",
@@ -15,53 +15,53 @@
   },
   "mediaSignal1": {
     "source": "Wikimedia Commons",
-    "title": "File:AL LADO DE LA BIBLIO.jpg",
-    "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:CristhianLV07&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:CristhianLV07 (page does not exist)\">CristhianLV07</a>",
+    "title": "File:Aulario de la FAPyD de la UNR.jpg",
+    "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Biancalois&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Biancalois (page does not exist)\">Biancalois</a>",
     "license": "CC0",
     "rights": "CC0/Public Domain only; selected automatically for commercial-use safety.",
-    "page": "https://commons.wikimedia.org/wiki/File:AL_LADO_DE_LA_BIBLIO.jpg"
+    "page": "https://commons.wikimedia.org/wiki/File:Aulario_de_la_FAPyD_de_la_UNR.jpg"
   },
   "mediaSignal2": {
     "source": "NOAA GOES",
-    "name": "NOAA GOES-18 CONUS",
-    "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/CONUS/GEOCOLOR/1250x750.jpg"
+    "name": "NOAA GOES-19 CONUS",
+    "url": "https://cdn.star.nesdis.noaa.gov/GOES19/ABI/CONUS/GEOCOLOR/1250x750.jpg"
   },
   "atmosphere": {
-    "name": "KPIA",
-    "station": "KPIA",
-    "lat": 40.6675,
-    "lon": -89.6842,
+    "name": "KROA",
+    "station": "KROA",
+    "lat": 37.3172,
+    "lon": -79.9737,
     "weather": "No coded weather",
-    "temperature": 1.7,
-    "dewpoint": -3.9,
-    "windSpeed": 0.0,
-    "windDirection": 0.0,
+    "temperature": 6.1,
+    "dewpoint": -0.6,
+    "windSpeed": 18.0,
+    "windDirection": 310.0,
     "visibility": "10+",
     "flightCategory": "VFR",
-    "observationTime": "2026-12-28T01:54:00.000Z",
-    "observationTimestamp": "2026-12-28T01:54:00+00:00",
-    "raw": "METAR KPIA 280154Z 00000KT 10SM CLR 02/M04 A3031 RMK AO2 SLP269 T00171039 $"
+    "observationTime": "2026-12-28T20:54:00.000Z",
+    "observationTimestamp": "2026-12-28T20:54:00+00:00",
+    "raw": "METAR KROA 282054Z 31018G29KT 10SM BKN032 06/M01 A2990 RMK AO2 PK WND 27037/2006 SLP129 T00611006 53019"
   },
   "randomPlace": {
-    "name": "KLAF",
-    "station": "KLAF",
-    "lat": 40.4124,
-    "lon": -86.9474,
+    "name": "UTDK",
+    "station": "UTDK",
+    "lat": 37.988,
+    "lon": 69.805,
     "weather": "No coded weather",
-    "temperature": 2.8,
-    "dewpoint": 0.0,
-    "windSpeed": 6.0,
-    "windDirection": 340.0,
-    "visibility": "10+",
-    "flightCategory": "VFR",
-    "observationTime": "2026-12-28T02:05:00.000Z",
-    "observationTimestamp": "2026-12-28T02:05:00+00:00",
-    "raw": "SPECI KLAF 280205Z AUTO 34006KT 10SM SCT028 BKN037 03/00 A3027 RMK AO2 T00280000 $"
+    "temperature": -1.0,
+    "dewpoint": -3.0,
+    "windSpeed": 0.0,
+    "windDirection": 0.0,
+    "visibility": "4.35",
+    "flightCategory": "MVFR",
+    "observationTime": "2026-12-28T20:30:00.000Z",
+    "observationTimestamp": "2026-12-28T20:30:00+00:00",
+    "raw": "METAR UTDK 282030Z 00000MPS 7000 NSC M01/M03 Q1027 R01/09//70 RMK QFE713/0950"
   },
   "globalPulse": {
     "population": {
-      "value": 8230944408,
-      "display": "8,230,944,408",
+      "value": 8231087801,
+      "display": "8,231,087,801",
       "source": "U.S. Census Bureau"
     },
     "co2": {
@@ -83,42 +83,42 @@
       "source": "Solar geometry (global area split)"
     },
     "cloudCover": {
-      "value": 65.4,
-      "display": "65.4%",
+      "value": 64.9,
+      "display": "64.9%",
       "source": "NOAA/NCEP GFS Total Cloud Cover (TCDC)",
-      "time": "2026-12-27T12:00:00Z"
+      "time": "2026-12-28T12:00:00Z"
     },
     "geomagnetic": {
-      "value": 1.7,
-      "display": "Kp 1.7",
+      "value": 2.7,
+      "display": "Kp 2.7",
       "source": "NOAA SWPC",
-      "time": "2026-12-27T21:00:00"
+      "time": "2026-12-28T15:00:00"
     }
   },
   "space": {
     "solarWind": {
-      "time": "2026-12-28T02:43:00Z",
-      "speed": 391.0
+      "time": "2026-12-28T20:56:00Z",
+      "speed": 394.0
     },
     "magneticField": {
-      "time": "2026-12-28T02:43:00Z",
-      "bt": 5.0,
-      "bz": 1.0
+      "time": "2026-12-28T20:56:00Z",
+      "bt": 6.0,
+      "bz": 5.0
     },
     "kp": {
-      "time": "2026-12-27T21:00:00",
-      "kp": 1.67
+      "time": "2026-12-28T15:00:00",
+      "kp": 2.67
     },
     "aurora": {
-      "value": 21.0,
-      "display": "MAX 21.0%",
+      "value": 20.0,
+      "display": "MAX 20.0%",
       "source": "NOAA SWPC OVATION",
-      "observationTime": "2026-12-28T02:42:00Z",
-      "forecastTime": "2026-12-28T03:46:00Z"
+      "observationTime": "2026-12-28T20:52:00Z",
+      "forecastTime": "2026-12-28T21:58:00Z"
     },
     "flux10cm": {
-      "time": "2026-12-27T20:00:00",
-      "flux": 103.0
+      "time": "2026-12-28T20:00:00",
+      "flux": 105.0
     }
   }
 }
