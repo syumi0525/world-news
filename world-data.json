@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T03:38:26.375839+00:00",
+  "generatedAt": "2026-12-29T19:08:55.921964+00:00",
   "sources": {
     "weather": "AviationWeather.gov",
     "spaceWeather": "NOAA SWPC",
@@ -15,11 +15,11 @@
   },
   "mediaSignal1": {
     "source": "Wikimedia Commons",
-    "title": "File:Active Wave At Popham Beach, Popham, Maine.jpg",
-    "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:FlaggSwagg&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:FlaggSwagg (page does not exist)\">FlaggSwagg</a>",
-    "license": "CC0",
+    "title": "File:Log hotel, lake Edouard (Qc, Canada) Quebec and lake St-John Railway, 1888.jpg",
+    "artist": "Kit Clark",
+    "license": "Public domain",
     "rights": "CC0/Public Domain only; selected automatically for commercial-use safety.",
-    "page": "https://commons.wikimedia.org/wiki/File:Active_Wave_At_Popham_Beach%2C_Popham%2C_Maine.jpg"
+    "page": "https://commons.wikimedia.org/wiki/File:Log_hotel%2C_lake_Edouard_%28Qc%2C_Canada%29_Quebec_and_lake_St-John_Railway%2C_1888.jpg"
   },
   "mediaSignal2": {
     "source": "NOAA GOES",
@@ -27,41 +27,41 @@
     "url": "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/CONUS/GEOCOLOR/1250x750.jpg"
   },
   "atmosphere": {
-    "name": "KACP",
-    "station": "KACP",
-    "lat": 30.7469,
-    "lon": -92.687,
+    "name": "K3LF",
+    "station": "K3LF",
+    "lat": 39.1605,
+    "lon": -89.6742,
     "weather": "No coded weather",
-    "temperature": 2.0,
-    "dewpoint": 1.0,
-    "windSpeed": 0.0,
-    "windDirection": 0.0,
-    "visibility": "10+",
+    "temperature": 2.6,
+    "dewpoint": 1.7,
+    "windSpeed": 6.0,
+    "windDirection": 10.0,
+    "visibility": "7",
     "flightCategory": "VFR",
-    "observationTime": "2026-12-29T03:35:00.000Z",
-    "observationTimestamp": "2026-12-29T03:35:00+00:00",
-    "raw": "METAR KACP 290335Z AUTO 00000KT 10SM CLR 02/01 A3019 RMK AO2"
+    "observationTime": "2026-12-29T18:55:00.000Z",
+    "observationTimestamp": "2026-12-29T18:55:00+00:00",
+    "raw": "METAR K3LF 291855Z AUTO 01006KT 7SM CLR 03/02 A3016 RMK AO2 T00260017"
   },
   "randomPlace": {
-    "name": "K1FW",
-    "station": "K1FW",
-    "lat": 41.364,
-    "lon": -103.489,
+    "name": "KBWW",
+    "station": "KBWW",
+    "lat": 46.1656,
+    "lon": -103.2964,
     "weather": "No coded weather",
-    "temperature": -3.7,
-    "dewpoint": -11.7,
-    "windSpeed": 13.0,
-    "windDirection": 230.0,
+    "temperature": 5.0,
+    "dewpoint": -8.0,
+    "windSpeed": 23.0,
+    "windDirection": 160.0,
     "visibility": "10+",
     "flightCategory": "VFR",
-    "observationTime": "2026-12-29T02:55:00.000Z",
-    "observationTimestamp": "2026-12-29T02:55:00+00:00",
-    "raw": "METAR K1FW 290255Z AUTO 23013KT 10SM CLR M04/M12 A3006 RMK AO2 SLP210 T10371117 57013 $"
+    "observationTime": "2026-12-29T18:55:00.000Z",
+    "observationTimestamp": "2026-12-29T18:55:00+00:00",
+    "raw": "METAR KBWW 291855Z AUTO 16023G28KT 10SM CLR 05/M08 A2982 RMK AO2"
   },
   "globalPulse": {
     "population": {
-      "value": 8231140036,
-      "display": "8,231,140,036",
+      "value": 8231262178,
+      "display": "8,231,262,178",
       "source": "U.S. Census Bureau"
     },
     "co2": {
@@ -83,38 +83,38 @@
       "source": "Solar geometry (global area split)"
     },
     "cloudCover": {
-      "value": 63.8,
-      "display": "63.8%",
+      "value": 66.3,
+      "display": "66.3%",
       "source": "NOAA/NCEP GFS Total Cloud Cover (TCDC)",
-      "time": "2026-12-29T00:00:00Z"
+      "time": "2026-12-29T12:00:00Z"
     },
     "geomagnetic": {
-      "value": 2.0,
-      "display": "Kp 2.0",
+      "value": 3.0,
+      "display": "Kp 3.0",
       "source": "NOAA SWPC",
-      "time": "2026-12-29T00:00:00"
+      "time": "2026-12-29T15:00:00"
     }
   },
   "space": {
     "solarWind": {
-      "time": "2026-12-29T03:34:00Z",
-      "speed": 386.0
+      "time": "2026-12-29T19:03:00Z",
+      "speed": 623.0
     },
     "magneticField": {
-      "time": "2026-12-29T03:34:00Z",
-      "bt": 9.0,
-      "bz": -9.0
+      "time": "2026-12-29T19:05:00Z",
+      "bt": 7.0,
+      "bz": -4.0
     },
     "kp": {
-      "time": "2026-12-29T00:00:00",
-      "kp": 2.0
+      "time": "2026-12-29T15:00:00",
+      "kp": 3.0
     },
     "aurora": {
-      "value": 38.0,
-      "display": "MAX 38.0%",
+      "value": 21.0,
+      "display": "MAX 21.0%",
       "source": "NOAA SWPC OVATION",
-      "observationTime": "2026-12-29T03:33:00Z",
-      "forecastTime": "2026-12-29T04:41:00Z"
+      "observationTime": "2026-12-29T19:03:00Z",
+      "forecastTime": "2026-12-29T19:44:00Z"
     },
     "flux10cm": {
       "time": "2026-12-28T20:00:00",
